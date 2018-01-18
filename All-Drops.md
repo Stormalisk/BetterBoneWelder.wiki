@@ -6,6 +6,8 @@
 
 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/a/a1/Meteor_Head.png?version=76122373d7226a84b113c1bc2f74db7f) = 1/5 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/9/9e/Meteorite.png?version=963f9fd3a04555e9bcb270714bb5ea62)
 
+![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/c/c5/Lava_Slime.png?version=2b40d0d21637e43e16c5bd32f2940a5e) = 1/7 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/8f/Hellstone.png?version=107a515788ea70307e1542f1654f2d5a)
+
 These are Ancient Parts ![](https://i.imgur.com/CG6QERY.png) They are used in crafting all themed workstations, including a custom one...
 
 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/d5/Dungeon_Slime_key.png?version=0dc1fac037935798ed2d86b0397182fc) = 1/12 ![](https://i.imgur.com/CG6QERY.png)
