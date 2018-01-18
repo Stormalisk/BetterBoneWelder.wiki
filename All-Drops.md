@@ -1,3 +1,1 @@
-![](https://i.imgur.com/CG6QERY.png)All Ancient Parts drops![](https://i.imgur.com/CG6QERY.png)
-
 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/c/c1/Dark_Caster.png?version=37903b3c922f156c85474c4cd40a027c)![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/6/6e/Diabolist_1.png?version=047f17c72430710eb29a2a4e72634d59)![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Necromancer_1.png?version=541a6714dd24659df7635ab3875e8e17)![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/40/Ragged_Caster_1.png?version=9a0b91533054e9880fa52e5db6241256)  = 1/4 1-2![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/f/f3/Book.png?version=ccf65177ce5405ac01e5e1703f4d0e01)
