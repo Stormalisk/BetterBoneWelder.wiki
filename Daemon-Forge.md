@@ -38,6 +38,8 @@
 
 2 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/2/23/Obsidian.png?version=f000f541312cf16a655e43d6110c3488) + ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/8f/Hellstone.png?version=107a515788ea70307e1542f1654f2d5a) + 2 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/b/b1/Clay_Block.png?version=a887f525843f361ce084ad0ff165634a) = ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/b/b8/Obsidian_Vase.png?version=c9c02bc9900f25715f5c81f5ba523af2)
 
+![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/0/0f/Furnace.png?version=cb6c112a77d91dc4e6e52eadb3bc92b8) + 30 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/8f/Hellstone.png?version=107a515788ea70307e1542f1654f2d5a) = ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/6/67/Hellforge.png?version=192a020f2d3b2c196ffc54f067a00e83)
+
 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/f/f1/Copper_Bar.png?version=5c4b09c307465d115a7166ef9f50d00e) = 3 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/7/78/Copper_Ore.png?version=f6217271d5de84fad48550e416f8f183)
 
 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/d6/Tin_Bar.png?version=103d71964c7c9bd186da3758672e8842) = 3 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/c/c4/Tin_Ore.png?version=e3810364e99addbbe31a9b417abc4a92)
