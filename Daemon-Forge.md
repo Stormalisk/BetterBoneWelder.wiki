@@ -6,7 +6,7 @@
 18 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/2/23/Obsidian.png?version=f000f541312cf16a655e43d6110c3488) + 2 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/8f/Hellstone.png?version=107a515788ea70307e1542f1654f2d5a) + 10 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/f/f3/Book.png?version=ccf65177ce5405ac01e5e1703f4d0e01) = ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/2/26/Obsidian_Bookcase.png?version=c5ec9c6a9590baf6538d861be974d074)
 
 
-4 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/2/23/Obsidian.png?version=f000f541312cf16a655e43d6110c3488) + ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/10/Bone_Torch.png?version=b7b3a021418a2d2550c6361516445d0e) = ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/d1/Obsidian_Candle.png?version=19eb7585e6a9162706e0490cc3d21de4)
+4 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/2/23/Obsidian.png?version=f000f541312cf16a655e43d6110c3488) + ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/b/b8/Demon_Torch.png?version=a23d23ea7d5a053244b00ff24eb8a643) = ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/d1/Obsidian_Candle.png?version=19eb7585e6a9162706e0490cc3d21de4)
 
 5 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/2/23/Obsidian.png?version=f000f541312cf16a655e43d6110c3488) + 3 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/b/b8/Demon_Torch.png?version=a23d23ea7d5a053244b00ff24eb8a643) = ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/80/Obsidian_Candelabra.png?version=23ad2ef88c106d8b7760a839d804b9b9)
 
