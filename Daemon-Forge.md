@@ -1,4 +1,4 @@
-![](https://i.imgur.com/mKxmP4e.gif) The Daemon forge cannot be found, you must make it using ancient parts and hellstone.
+![](https://i.imgur.com/mKxmP4e.gif) The Daemon forge cannot be found, you must make it using ancient parts, obsidian, and hellstone.
 
 9 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/2/23/Obsidian.png?version=f000f541312cf16a655e43d6110c3488) + ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/8f/Hellstone.png?version=107a515788ea70307e1542f1654f2d5a) = ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/b/b8/Obsidian_Work_Bench.png?version=77227accb356cdf3627ff26fdea16e68)
 
