@@ -51,7 +51,7 @@
 
 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/44/Mud_Block.png?version=7de240364d0f7fb8d0807b89f0c178b0) + ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/dc/Sand_Block.png?version=5e359a8453de7090aa3cca58466660a2)(Any) = 2 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/b/b1/Clay_Block.png?version=a887f525843f361ce084ad0ff165634a)
 
-2 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/b/b6/Ebonsand_Block.png?version=bdc1186742a82b0c0b2e378d9e0aab6d) or 2 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/3/3f/Crimsand_Block.png?version=f35fbd2287351a0dabdcf372d2fe907d) or 2 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/5/5b/Pearlsand_Block.png?version=ee1ae3031a06990db398c03524318a46) = ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/15/Glass.png?version=c0a830a4fa669e946ca25acc41572d62)
+2 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/3/3f/Hardened_Ebonsand_Block.png?version=17873566f622b9bf9eb67a77980b4cc2) or 2 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/2/21/Hardened_Crimsand_Block.png?version=c42f835672ff08d3a41c763f5944392d) or 2 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/7/7d/Hardened_Pearlsand_Block.png?version=23317be75b2830b4293ec547eae6c47c) = ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/15/Glass.png?version=c0a830a4fa669e946ca25acc41572d62)
 
 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/17/Hellforge_%28placed%29.gif?version=8c138d2723708978536acdc211798cc3) Hellforge or above
 
