@@ -91,7 +91,7 @@
 
 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/2/27/Lava.png?version=cb133bacf1b6f473090774dd8b72b1a4) + ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Rain_Cloud.png?version=3f483e6c99b12dcad2df3547f8eeff4d) = ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/d2/Cloud.png?version=6f96d1da9bcb29c92df7e97d7efb1463)
 
-![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/9/9d/Water.png?version=9a9e61e216cd101995cde9a06fbaeb3b) + ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/2/29/Waterleaf_Seeds.png?version=69261a5b5a23f171048ef991573ce154) = 25 ![](![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/d2/Cloud.png?version=6f96d1da9bcb29c92df7e97d7efb1463))
+![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/9/9d/Water.png?version=9a9e61e216cd101995cde9a06fbaeb3b) + ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/2/29/Waterleaf_Seeds.png?version=69261a5b5a23f171048ef991573ce154) = 25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/d2/Cloud.png?version=6f96d1da9bcb29c92df7e97d7efb1463)
 
 2 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/6/6c/Iron_Bar.png?version=d3f0edacf99135327a8b83a39f590c35) (or ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/10/Lead_Bar.png?version=4fa283fd3818af9900c82bc6f9ca7e39)) + 8 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/a/a1/Sunplate_Block.png?version=6c16e6e36f2b44dad8a605409ec968ad) = ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/c/c4/Skyware_Chest.png?version=0c176dbbec5876588e1c2f12d917c828)
 
