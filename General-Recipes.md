@@ -1,0 +1,11 @@
+![](https://i.imgur.com/rLBUYYB.png) These are enchanted acorns, they are used for livingwood crafting, and another recipe...
+
+![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/9/91/Work_Bench.png?version=35b5e4f4b7c146350b0274f27fb8f2ba) Any workbench
+
+8 ![](https://i.imgur.com/rLBUYYB.png) + 30 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/df/Wood.png?version=0067b51d29fccd538a80af6c0de968a3) = ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/9/9b/Living_Loom.png?version=d0b69223805a6b5bf92df501be9f24d7)
+
+2 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/6/6c/Iron_Bar.png?version=d3f0edacf99135327a8b83a39f590c35) (or ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/10/Lead_Bar.png?version=4fa283fd3818af9900c82bc6f9ca7e39)) + 8 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/2/27/Rich_Mahogany.png?version=e5c1dc9c619174749d5752c5d29ade1b) + 2 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/f/ff/Vine.png?version=63cd5551d2312cbba57504c56a5fc33a) = ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/7/79/Ivy_Chest.png?version=05d7741512d373be0ea7e0832de409f9)
+
+2 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/6/6c/Iron_Bar.png?version=d3f0edacf99135327a8b83a39f590c35) (or ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/10/Lead_Bar.png?version=4fa283fd3818af9900c82bc6f9ca7e39)) + 8 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/df/Wood.png?version=0067b51d29fccd538a80af6c0de968a3) + 20 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/48/Cobweb.png?version=1b2538567082c3211d5ec6a53a6d8681) = ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/2/20/Web_Covered_Chest.png?version=28e6d119fbc382dace5b6915110e1701)
+
+![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/c/cd/Acorn.png?version=6a17cb44feaa51eab8910a4d2bba5e37) + ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/9/9c/Fallen_Star.png?version=1f010b8c5b65659611420c5591938b94) + ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/e/ef/Grass_Seeds.png?version=b6861205dd36930b4d2afd93f8679908) = ![](https://i.imgur.com/rLBUYYB.png)
