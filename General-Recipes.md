@@ -22,7 +22,6 @@
 
 2 ![](https://i.imgur.com/CG6QERY.png) + 10 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/c/c2/Hive.png?version=2f98a6a6285d7478b1605ee4e41eb030) + 20 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/80/Honey_Block.png?version=1b697b4b5935e0808c6ac1c6a698756f) = ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/9/91/Honey_Dispenser.png?version=2465a07372652889572f842e69664dff)
 
-
 2 ![](https://i.imgur.com/CG6QERY.png) + 30 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/b/b1/Ice_Block.png?version=d81da02b0f2fdfaeaa40adeb0a880a76)(Any) = ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/c/cf/Ice_Machine.png?version=3e859adfbfc471b7651e7d17d000ef22)
 
 2 ![](https://i.imgur.com/CG6QERY.png) + 30 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/0/08/Lihzahrd_Brick.png?version=d097970e235a92c0f60c2f6383682547) = ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/f/f2/Lihzahrd_Furnace.png?version=67ffb5bd0219a72e0a4ab0c00e931244)
@@ -44,6 +43,32 @@
 2 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/6/6c/Iron_Bar.png?version=d3f0edacf99135327a8b83a39f590c35) (or ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/10/Lead_Bar.png?version=4fa283fd3818af9900c82bc6f9ca7e39)) + 2 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/6/67/Demonite_Bar.png?version=02d0767506232cdb01f359ae554dfd05) (or ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/c/ce/Crimtane_Bar.png?version=64f11fa8ec20f2d169d1724b4ed82bc6)) + 2 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/2/23/Obsidian.png?version=f000f541312cf16a655e43d6110c3488) = ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/2/25/Shadow_Chest.png?version=fcf8fea3e3b531bd499e76fcdfd636ae)
 
 2 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/6/6c/Iron_Bar.png?version=d3f0edacf99135327a8b83a39f590c35) (or ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/10/Lead_Bar.png?version=4fa283fd3818af9900c82bc6f9ca7e39)) + 2 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/9/94/Silver_Bar.png?version=73e78933c22c6e565c0028005ab3b08e) (or ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/f/f3/Tungsten_Bar.png?version=3e38b994486c5c3a74adf2056f46ea5a)) + 2 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/b/b1/Coral.png?version=7a3aa575284c44591143720efbe2d69b) + ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/f/f4/Sky_Blue_Paint.png?version=814776cd3a59ff4731f3bc1990aa84d6) + ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/9/9f/Blue_Paint.png?version=7863bb3ff602820376dd32a01398d636) = ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/9/92/Water_Chest.png?version=dd8095c2da505387fb109e11ad906f40)
+
+![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/17/Heavy_Work_Bench_%28placed%29.png?version=03162b0d3bbdc218057460acf6ce70ca) Heavy workbench
+
+10 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/3/37/Stone_Block.png?version=5ba4c50051ddcb716d077674641bcec7) = ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/c/c9/Tombstone.png?version=a59b3eade2c6ac339a5f7f5832d862f2)
+
+8 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/df/Wood.png?version=0067b51d29fccd538a80af6c0de968a3) + 2 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/3/37/Stone_Block.png?version=5ba4c50051ddcb716d077674641bcec7) + 2 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/f/ff/Vine.png?version=63cd5551d2312cbba57504c56a5fc33a) = ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/6/68/Grave_Marker.png?version=3805e405ce06ab8a5f12d0737942b48f)
+
+
+8 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/df/Wood.png?version=0067b51d29fccd538a80af6c0de968a3) + 2 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/3/37/Stone_Block.png?version=5ba4c50051ddcb716d077674641bcec7) = ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/48/Cross_Grave_Marker.png?version=abf4f0542e787d068327654cf61e2b63)
+
+10 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/3/37/Stone_Block.png?version=5ba4c50051ddcb716d077674641bcec7) = ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/c/cf/Headstone.png?version=18fafb69c6b50886feaf37700356d22a)
+
+
+10 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/3/37/Stone_Block.png?version=5ba4c50051ddcb716d077674641bcec7) + 2 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/f/ff/Vine.png?version=63cd5551d2312cbba57504c56a5fc33a) = ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/0/01/Gravestone.png?version=9930e115d6c72a07a9af26b98539fca4)
+
+10 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/2/23/Obsidian.png?version=f000f541312cf16a655e43d6110c3488) = ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/b/be/Obelisk.png?version=bc49027b764eeb116125fef60ff66930)
+
+6 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/2/23/Obsidian.png?version=f000f541312cf16a655e43d6110c3488) + 2 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Gold_Bar.png?version=fd1954cf51d156a571da026342b5cf6f) = ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/0/0a/Golden_Tombstone.png?version=eedb2c998a1bcc63466b9314a55e9c03)
+
+6 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/2/23/Obsidian.png?version=f000f541312cf16a655e43d6110c3488) + 2 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Gold_Bar.png?version=fd1954cf51d156a571da026342b5cf6f) = ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/2/27/Golden_Headstone.png?version=7396972d3804cee00d3ff3092588ad59)
+
+6 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/2/23/Obsidian.png?version=f000f541312cf16a655e43d6110c3488) + 2 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Gold_Bar.png?version=fd1954cf51d156a571da026342b5cf6f) = ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/2/21/Golden_Gravestone.png?version=69a8f685498a7c5465f11ee24cbd4294)
+
+6 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/2/23/Obsidian.png?version=f000f541312cf16a655e43d6110c3488) + 2 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Gold_Bar.png?version=fd1954cf51d156a571da026342b5cf6f) = ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/3/3d/Golden_Grave_Marker.png?version=b86335c4640ef0a36816002ebd824a52)
+
+6 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/2/23/Obsidian.png?version=f000f541312cf16a655e43d6110c3488) + 2 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Gold_Bar.png?version=fd1954cf51d156a571da026342b5cf6f) = ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/df/Golden_Cross_Grave_Marker.png?version=fb522b5101eef8a0fd2bac52fce0c541)
 
 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/3/32/Furnace_%28placed%29.gif?version=fac047de72c791f48fcc22221e7ce62a) Any furnace
 
