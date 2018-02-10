@@ -10,6 +10,8 @@
 
 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/2/27/Goblin_Scout.png?version=b15369bdf135565d73818009f2197ab1) = 1/12 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/46/Radar.png?version=6868738dc5aef1cfb468f677844de42b)
 
+![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/2/27/Goblin_Scout.png?version=b15369bdf135565d73818009f2197ab1) = 1/40 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/c/c3/Lifeform_Analyzer.png?version=1551258d2b7219812cac8447616dbeddb)
+
 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/thumb/e/ea/Tim.png/30px-Tim.png?version=3de6b7ca7a6a53700506eeb1399dc57e) = 1/2 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/0/0c/DPS_Meter.png?version=922cc59e50a69da369f7226884771efd)
 
 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/thumb/2/24/Doctor_Bones.png/30px-Doctor_Bones.png?version=f424f80f4ac7629cffe3529d156f8ca5) = 1/2 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/c/c6/Stopwatch.png?version=38ee250b9348558cf506c23328bb3fc5)
