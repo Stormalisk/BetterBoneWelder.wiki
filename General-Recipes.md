@@ -153,3 +153,102 @@
 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/5/5b/Pearlsand_Block.png?version=ee1ae3031a06990db398c03524318a46) = ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/7/7d/Hardened_Pearlsand_Block.png?version=23317be75b2830b4293ec547eae6c47c)
 
 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/7/7d/Hardened_Pearlsand_Block.png?version=23317be75b2830b4293ec547eae6c47c) = ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/2/23/Pearlsandstone_Block.png?version=7ceec50b48bfd2f7038a9ccc8a753aa0)
+
+![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/8e/Alchemy_Table_%28placed%29.gif?version=e1429d89b3a685fcf6ea0555dba80cd6) Alchemy Table 
+
+(((Note: These recipes are not affected by the 33% chance to not to consume an ingredient)))
+
+5 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/e/ef/Grass_Seeds.png?version=b6861205dd36930b4d2afd93f8679908) + ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/6/65/Pixie_Dust.png?version=8a12a99d5639c16905a6d59e71150ead) + ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/c/c8/Deathweed.png?version=ddb3790309944dd2165f5e6a7557ce69) = 5 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/c/cc/Hallowed_Seeds.png?version=c56564a6cf339a3680e4789144f1d4d2)
+
+50 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/b/b1/Ice_Block.png?version=d81da02b0f2fdfaeaa40adeb0a880a76) + ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/6/65/Pixie_Dust.png?version=8a12a99d5639c16905a6d59e71150ead) + 
+2 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/c/cc/Hallowed_Seeds.png?version=c56564a6cf339a3680e4789144f1d4d2) = 50 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/5/5b/Pink_Ice_Block.png?version=04d6deb86505938b8749c97275054f9f)
+
+25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/5/5b/Pink_Ice_Block.png?version=04d6deb86505938b8749c97275054f9f) + ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/88/Vile_Powder.png?version=8a84db616e4350629c1ea9a7916148a5) = 25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/b/b1/Ice_Block.png?version=d81da02b0f2fdfaeaa40adeb0a880a76)
+
+25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/5/5b/Pink_Ice_Block.png?version=04d6deb86505938b8749c97275054f9f) + ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/d2/Vicious_Powder.png?version=23ccdd020a86f55e887034a67f98cca5) = 25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/b/b1/Ice_Block.png?version=d81da02b0f2fdfaeaa40adeb0a880a76)
+
+50 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/dc/Sand_Block.png?version=5e359a8453de7090aa3cca58466660a2) + ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/6/65/Pixie_Dust.png?version=8a12a99d5639c16905a6d59e71150ead) + 
+2 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/c/cc/Hallowed_Seeds.png?version=c56564a6cf339a3680e4789144f1d4d2) = 50 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/5/5b/Pearlsand_Block.png?version=ee1ae3031a06990db398c03524318a46)
+
+50 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/7/7a/Hardened_Sand_Block.png?version=67fc01c92a8f2019e6e4e2c21eeabeda) + ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/6/65/Pixie_Dust.png?version=8a12a99d5639c16905a6d59e71150ead) + 
+2 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/c/cc/Hallowed_Seeds.png?version=c56564a6cf339a3680e4789144f1d4d2) = 50 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/7/7d/Hardened_Pearlsand_Block.png?version=23317be75b2830b4293ec547eae6c47c)
+
+50 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1b/Sandstone_Block.png?version=102be4589916ab8e551f0edbda32cec2) + ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/6/65/Pixie_Dust.png?version=8a12a99d5639c16905a6d59e71150ead) + 
+2 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/c/cc/Hallowed_Seeds.png?version=c56564a6cf339a3680e4789144f1d4d2) = 50 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/2/23/Pearlsandstone_Block.png?version=7ceec50b48bfd2f7038a9ccc8a753aa0)
+
+25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/5/5b/Pearlsand_Block.png?version=ee1ae3031a06990db398c03524318a46) + ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/88/Vile_Powder.png?version=8a84db616e4350629c1ea9a7916148a5) = 25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/dc/Sand_Block.png?version=5e359a8453de7090aa3cca58466660a2)
+
+25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/5/5b/Pearlsand_Block.png?version=ee1ae3031a06990db398c03524318a46) + ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/d2/Vicious_Powder.png?version=23ccdd020a86f55e887034a67f98cca5) = 25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/dc/Sand_Block.png?version=5e359a8453de7090aa3cca58466660a2)
+
+25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/7/7d/Hardened_Pearlsand_Block.png?version=23317be75b2830b4293ec547eae6c47c) + ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/88/Vile_Powder.png?version=8a84db616e4350629c1ea9a7916148a5) = 25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/7/7a/Hardened_Sand_Block.png?version=67fc01c92a8f2019e6e4e2c21eeabeda)
+
+25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/7/7d/Hardened_Pearlsand_Block.png?version=23317be75b2830b4293ec547eae6c47c) + ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/d2/Vicious_Powder.png?version=23ccdd020a86f55e887034a67f98cca5) = 25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/7/7a/Hardened_Sand_Block.png?version=67fc01c92a8f2019e6e4e2c21eeabeda)
+
+25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/2/23/Pearlsandstone_Block.png?version=7ceec50b48bfd2f7038a9ccc8a753aa0) + ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/88/Vile_Powder.png?version=8a84db616e4350629c1ea9a7916148a5) = 25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1b/Sandstone_Block.png?version=102be4589916ab8e551f0edbda32cec2)
+
+25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/2/23/Pearlsandstone_Block.png?version=7ceec50b48bfd2f7038a9ccc8a753aa0) + ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/d2/Vicious_Powder.png?version=23ccdd020a86f55e887034a67f98cca5) = 25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1b/Sandstone_Block.png?version=102be4589916ab8e551f0edbda32cec2)
+
+50 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/3/37/Stone_Block.png?version=5ba4c50051ddcb716d077674641bcec7) + ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/6/65/Pixie_Dust.png?version=8a12a99d5639c16905a6d59e71150ead) + 
+2 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/c/cc/Hallowed_Seeds.png?version=c56564a6cf339a3680e4789144f1d4d2) = 50 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/6/67/Pearlstone_Block.png?version=a973c9f1cb2f8155333e6ef0c9b900e2)
+
+25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/6/67/Pearlstone_Block.png?version=a973c9f1cb2f8155333e6ef0c9b900e2) + ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/88/Vile_Powder.png?version=8a84db616e4350629c1ea9a7916148a5) = 25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/3/37/Stone_Block.png?version=5ba4c50051ddcb716d077674641bcec7)
+
+25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/6/67/Pearlstone_Block.png?version=a973c9f1cb2f8155333e6ef0c9b900e2) + ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/d2/Vicious_Powder.png?version=23ccdd020a86f55e887034a67f98cca5) = 25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/3/37/Stone_Block.png?version=5ba4c50051ddcb716d077674641bcec7)
+
+5 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/e/ef/Grass_Seeds.png?version=b6861205dd36930b4d2afd93f8679908) + 5 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/88/Vile_Powder.png?version=8a84db616e4350629c1ea9a7916148a5) + ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/c/c8/Deathweed.png?version=ddb3790309944dd2165f5e6a7557ce69) = 5 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/80/Corrupt_Seeds.png?version=744a78c73c9fd417ab8eacd2510a9d0f)
+
+4 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/80/Corrupt_Seeds.png?version=744a78c73c9fd417ab8eacd2510a9d0f) + ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/7/7c/Blinkroot.png?version=24476bf28950f56cf3685b1ab69fbbfa) + ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/c/c8/Deathweed.png?version=ddb3790309944dd2165f5e6a7557ce69) = 4 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/d3/Crimson_Seeds.png?version=3a5dec7d0f5ba201f440a27331ea03b8)
+
+25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/b/b1/Ice_Block.png?version=d81da02b0f2fdfaeaa40adeb0a880a76) + ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/88/Vile_Powder.png?version=8a84db616e4350629c1ea9a7916148a5) + 
+![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/80/Corrupt_Seeds.png?version=744a78c73c9fd417ab8eacd2510a9d0f) = 25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/6/6c/Purple_Ice_Block.png?version=60599d0f895b37a99d360b206c127b5c)
+
+25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/6/6c/Purple_Ice_Block.png?version=60599d0f895b37a99d360b206c127b5c) + ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/b/b8/Purification_Powder.png?version=c0fc23120a56bb3a6f9b7be236e52bb1) = 25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/b/b1/Ice_Block.png?version=d81da02b0f2fdfaeaa40adeb0a880a76)
+
+25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/dc/Sand_Block.png?version=5e359a8453de7090aa3cca58466660a2) + ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/88/Vile_Powder.png?version=8a84db616e4350629c1ea9a7916148a5) + 
+![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/80/Corrupt_Seeds.png?version=744a78c73c9fd417ab8eacd2510a9d0f) = 25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/b/b6/Ebonsand_Block.png?version=bdc1186742a82b0c0b2e378d9e0aab6d)
+
+25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/7/7a/Hardened_Sand_Block.png?version=67fc01c92a8f2019e6e4e2c21eeabeda) + ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/88/Vile_Powder.png?version=8a84db616e4350629c1ea9a7916148a5) + 
+![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/80/Corrupt_Seeds.png?version=744a78c73c9fd417ab8eacd2510a9d0f) = 25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/3/3f/Hardened_Ebonsand_Block.png?version=17873566f622b9bf9eb67a77980b4cc2)
+
+25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1b/Sandstone_Block.png?version=102be4589916ab8e551f0edbda32cec2) + ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/88/Vile_Powder.png?version=8a84db616e4350629c1ea9a7916148a5) + 
+![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/80/Corrupt_Seeds.png?version=744a78c73c9fd417ab8eacd2510a9d0f) = 25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/0/0a/Ebonsandstone_Block.png?version=1dc2768d61f9b7041ac6b488f289da6a)
+
+25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/b/b6/Ebonsand_Block.png?version=bdc1186742a82b0c0b2e378d9e0aab6d) + ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/b/b8/Purification_Powder.png?version=c0fc23120a56bb3a6f9b7be236e52bb1) = 25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/dc/Sand_Block.png?version=5e359a8453de7090aa3cca58466660a2)
+
+25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/3/3f/Hardened_Ebonsand_Block.png?version=17873566f622b9bf9eb67a77980b4cc2) + ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/b/b8/Purification_Powder.png?version=c0fc23120a56bb3a6f9b7be236e52bb1) = 25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/7/7a/Hardened_Sand_Block.png?version=67fc01c92a8f2019e6e4e2c21eeabeda)
+
+25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/0/0a/Ebonsandstone_Block.png?version=1dc2768d61f9b7041ac6b488f289da6a) + ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/b/b8/Purification_Powder.png?version=c0fc23120a56bb3a6f9b7be236e52bb1) = 25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1b/Sandstone_Block.png?version=102be4589916ab8e551f0edbda32cec2)
+
+25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/3/37/Stone_Block.png?version=5ba4c50051ddcb716d077674641bcec7) + ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/88/Vile_Powder.png?version=8a84db616e4350629c1ea9a7916148a5) + 
+![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/80/Corrupt_Seeds.png?version=744a78c73c9fd417ab8eacd2510a9d0f) = 25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/6/64/Ebonstone_Block.png?version=56898cc30b3bf7d78a6f3e5295266091)
+
+25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/6/64/Ebonstone_Block.png?version=56898cc30b3bf7d78a6f3e5295266091) + ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/b/b8/Purification_Powder.png?version=c0fc23120a56bb3a6f9b7be236e52bb1) = 25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/3/37/Stone_Block.png?version=5ba4c50051ddcb716d077674641bcec7)
+
+5 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/e/ef/Grass_Seeds.png?version=b6861205dd36930b4d2afd93f8679908) + 5 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/d2/Vicious_Powder.png?version=23ccdd020a86f55e887034a67f98cca5) + ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/c/c8/Deathweed.png?version=ddb3790309944dd2165f5e6a7557ce69) = 5 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/d3/Crimson_Seeds.png?version=3a5dec7d0f5ba201f440a27331ea03b8)
+
+4 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/d3/Crimson_Seeds.png?version=3a5dec7d0f5ba201f440a27331ea03b8) + ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/7/7c/Blinkroot.png?version=24476bf28950f56cf3685b1ab69fbbfa) + ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/c/c8/Deathweed.png?version=ddb3790309944dd2165f5e6a7557ce69) = 4 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/80/Corrupt_Seeds.png?version=744a78c73c9fd417ab8eacd2510a9d0f)
+
+25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/b/b1/Ice_Block.png?version=d81da02b0f2fdfaeaa40adeb0a880a76) + ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/d2/Vicious_Powder.png?version=23ccdd020a86f55e887034a67f98cca5) + 
+![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/d3/Crimson_Seeds.png?version=3a5dec7d0f5ba201f440a27331ea03b8) = 25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/c/c3/Red_Ice_Block.png?version=91093f8936f3e0701373ee10e89dab60)
+
+25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/c/c3/Red_Ice_Block.png?version=91093f8936f3e0701373ee10e89dab60) + ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/b/b8/Purification_Powder.png?version=c0fc23120a56bb3a6f9b7be236e52bb1) = 25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/b/b1/Ice_Block.png?version=d81da02b0f2fdfaeaa40adeb0a880a76)
+
+25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/dc/Sand_Block.png?version=5e359a8453de7090aa3cca58466660a2) + ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/d2/Vicious_Powder.png?version=23ccdd020a86f55e887034a67f98cca5) + 
+![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/d3/Crimson_Seeds.png?version=3a5dec7d0f5ba201f440a27331ea03b8) = 25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/3/3f/Crimsand_Block.png?version=f35fbd2287351a0dabdcf372d2fe907d)
+
+25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/7/7a/Hardened_Sand_Block.png?version=67fc01c92a8f2019e6e4e2c21eeabeda) + ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/d2/Vicious_Powder.png?version=23ccdd020a86f55e887034a67f98cca5) + 
+![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/d3/Crimson_Seeds.png?version=3a5dec7d0f5ba201f440a27331ea03b8) = 25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/2/21/Hardened_Crimsand_Block.png?version=c42f835672ff08d3a41c763f5944392d)
+
+25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1b/Sandstone_Block.png?version=102be4589916ab8e551f0edbda32cec2) + ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/d2/Vicious_Powder.png?version=23ccdd020a86f55e887034a67f98cca5) + 
+![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/d3/Crimson_Seeds.png?version=3a5dec7d0f5ba201f440a27331ea03b8) = 25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/5/56/Crimsandstone_Block.png?version=90023bd54577fc3cca10eda8137e79a7)
+
+25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/3/3f/Crimsand_Block.png?version=f35fbd2287351a0dabdcf372d2fe907d) + ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/b/b8/Purification_Powder.png?version=c0fc23120a56bb3a6f9b7be236e52bb1) = 25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/dc/Sand_Block.png?version=5e359a8453de7090aa3cca58466660a2)
+
+25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/2/21/Hardened_Crimsand_Block.png?version=c42f835672ff08d3a41c763f5944392d) + ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/b/b8/Purification_Powder.png?version=c0fc23120a56bb3a6f9b7be236e52bb1) = 25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/7/7a/Hardened_Sand_Block.png?version=67fc01c92a8f2019e6e4e2c21eeabeda)
+
+25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/5/56/Crimsandstone_Block.png?version=90023bd54577fc3cca10eda8137e79a7) + ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/b/b8/Purification_Powder.png?version=c0fc23120a56bb3a6f9b7be236e52bb1) = 25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1b/Sandstone_Block.png?version=102be4589916ab8e551f0edbda32cec2)
+
+25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/3/37/Stone_Block.png?version=5ba4c50051ddcb716d077674641bcec7) + ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/d2/Vicious_Powder.png?version=23ccdd020a86f55e887034a67f98cca5) + 
+![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/d3/Crimson_Seeds.png?version=3a5dec7d0f5ba201f440a27331ea03b8) = 25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/b/b0/Crimstone_Block.png?version=e35e9e349c66f4be9784801d98e5eb19)
+
+25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/b/b0/Crimstone_Block.png?version=e35e9e349c66f4be9784801d98e5eb19) + ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/b/b8/Purification_Powder.png?version=c0fc23120a56bb3a6f9b7be236e52bb1) = 25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/3/37/Stone_Block.png?version=5ba4c50051ddcb716d077674641bcec7)
