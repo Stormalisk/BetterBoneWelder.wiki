@@ -252,3 +252,9 @@
 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/d3/Crimson_Seeds.png?version=3a5dec7d0f5ba201f440a27331ea03b8) = 25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/b/b0/Crimstone_Block.png?version=e35e9e349c66f4be9784801d98e5eb19)
 
 25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/b/b0/Crimstone_Block.png?version=e35e9e349c66f4be9784801d98e5eb19) + ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/b/b8/Purification_Powder.png?version=c0fc23120a56bb3a6f9b7be236e52bb1) = 25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/3/37/Stone_Block.png?version=5ba4c50051ddcb716d077674641bcec7)
+
+![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/7/7c/Blinkroot.png?version=24476bf28950f56cf3685b1ab69fbbfa) + 5 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/6/65/Pixie_Dust.png?version=8a12a99d5639c16905a6d59e71150ead) + 
+![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/d0/Corruption_Key.png?version=0037f06af5fb5c6108331be5b1b75cfa) + ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/7/7f/Vampire_Knives.png?version=89ed7b9628c9b8863e425cbb0268c880) = ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/8a/Scourge_of_the_Corruptor.png?version=3099d483382c2e0dc0ccdc7e1c7d600c)
+
+![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/7/7c/Blinkroot.png?version=24476bf28950f56cf3685b1ab69fbbfa) + 5 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/6/65/Pixie_Dust.png?version=8a12a99d5639c16905a6d59e71150ead) + 
+![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/49/Crimson_Key.png?version=9a32d3d096c961eac8dd3e163f515f03) + ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/8a/Scourge_of_the_Corruptor.png?version=3099d483382c2e0dc0ccdc7e1c7d600c) = ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/7/7f/Vampire_Knives.png?version=89ed7b9628c9b8863e425cbb0268c880)
