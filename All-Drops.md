@@ -25,5 +25,5 @@ These are Ancient Parts ![](https://i.imgur.com/CG6QERY.png) They are used in cr
 
 ![](https://gamepedia.cursecdn.com/terraria_gamepedia/8/8f/Tomb_Crawler_%28Head%29.png?version=d3f874612d2806b3c30a45cdc02070c3)![](https://gamepedia.cursecdn.com/terraria_gamepedia/d/da/Dune_Splicer_%28Head%29.png?version=89caf4e7e933e85989fea9530ddd8b00) =  1/64 ![](https://i.imgur.com/CG6QERY.png)
 
-![](https://drive.google.com/open?id=1kLw_lOoDBR4xNRq8-TO29jEUo_lHU2AW) = 1/120 ![](https://i.imgur.com/CG6QERY.png)
+![](https://lh3.googleusercontent.com/QpzK1Rf5A_mf31zJGqJVIqayRrSb8qgt9ulSwdfBMz34CMdtt0wO-bIEiS3W0pDPttgxTj8YPEBm2IlXH8ehWlSD49PFcnn1ZyAqo_MmEuCbp7zKnpPa9nvYvLIcQPL3TtiEeLpXAGwvMl8rQR9MnzFskzo4NVgmMuvZ2xBC1bBFWeeLg16H5mMGQiTP3lNXcjouIcR6UhnxLq-ixPekeOWlrOzr9iBVe8rgXbnA-oYk3lqqF1LWzTRt8nUhnfBouJITj9tryq24Ok4Bz9qqyPMQydbAvVAvdmpM_oHEz0qRF36K3uilrvWOfjw9yulKTzKRmLnfaHQyNgOXjLrrEDgtbnPBY0QV_XrnkV3Ftxs4bkOBADH52X6oWEI6JCNMYH5yaH1z9VyFq_34m5q_VoDxTE5Mm1ITpGLiGBRvByAs80nsuyye8A46X9bIyulOXjWCiN0dsLMtkkgu5W45-VZ2QUHXC20EOOgs5PfJYjzupqBB_AzUaSkUWr6GGK5jC0qVXUK731zAGbzmX4yGZrlTvRzTVyVmqJVqSa0bYTx62NUsEx9jEiZ1G5xEdgz-B5HpGlX_t5y6cDJN5_rEBdwmFiO3cCRIxd8HvXHEVWCiJYDj4uV5LYELv3QG-L7Kv6Y74usVLpdkuY9zdkB2-CY5RQNqgY_CKkXcaLHr3p2HBuS2ihIinw=s60-no?authuser=0) = 1/120 ![](https://i.imgur.com/CG6QERY.png)
 
