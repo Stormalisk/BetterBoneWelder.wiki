@@ -25,5 +25,5 @@ These are Ancient Parts ![](https://i.imgur.com/CG6QERY.png) They are used in cr
 
 ![](https://gamepedia.cursecdn.com/terraria_gamepedia/8/8f/Tomb_Crawler_%28Head%29.png?version=d3f874612d2806b3c30a45cdc02070c3)![](https://gamepedia.cursecdn.com/terraria_gamepedia/d/da/Dune_Splicer_%28Head%29.png?version=89caf4e7e933e85989fea9530ddd8b00) =  1/64 ![](https://i.imgur.com/CG6QERY.png)
 
-![](https://gamepedia.cursecdn.com/terraria_gamepedia/7/7e/Blood_Crawler.png?version=87691bfa2a362c30e1108e24fc8732e6) = 1/120 ![](https://i.imgur.com/CG6QERY.png)
+![](https://drive.google.com/file/d/1kLw_lOoDBR4xNRq8-TO29jEUo_lHU2AW/view?usp=sharing) = 1/120 ![](https://i.imgur.com/CG6QERY.png)
 
