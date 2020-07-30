@@ -1,12 +1,12 @@
 ![](https://gamepedia.cursecdn.com/terraria_gamepedia/c/c1/Dark_Caster.png?version=b3d5bc86534526624a581992ebb7036a)![](https://gamepedia.cursecdn.com/terraria_gamepedia/7/75/Diabolist_2.png?version=86a4883609b5d48dea432a75ae26b0e6)![](https://gamepedia.cursecdn.com/terraria_gamepedia/3/3a/Necromancer_2.png?version=784e9a7ec1c99d9bed9617ea5dcc24f2)![](https://gamepedia.cursecdn.com/terraria_gamepedia/4/40/Ragged_Caster_1.png?version=9c0a21b0b089a33d7023117a2b5185e6)  = 1/4 1-2 ![](https://gamepedia.cursecdn.com/terraria_gamepedia/d/d5/Book_%28old%29.png?version=d0a4f27fd7e2b0024f3cc8f3de5a3fba)
 
-![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/thumb/6/6b/Hoplite.png/28px-Hoplite.png?version=531957c0ffca223b1ffb114e899f8c1f) = 1/1 5-10 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/e/ed/Marble_Block.png?version=85eba37a3c71628187de100a3d892e7b)
+![](https://gamepedia.cursecdn.com/terraria_gamepedia/6/6b/Hoplite.png?version=7a8f051e37c0181ce9b06bd82e7a3486) = 1/1 5-10 ![](https://gamepedia.cursecdn.com/terraria_gamepedia/e/ed/Marble_Block.png?version=00e865bd02232184c2c74111c2fc9a50)
 
-![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/thumb/c/c3/Medusa.png/35px-Medusa.png?version=a4ce1877367ae97628b62181b226183f) = 1/1 15-30 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/e/ed/Marble_Block.png?version=85eba37a3c71628187de100a3d892e7b)
+![](https://gamepedia.cursecdn.com/terraria_gamepedia/c/c3/Medusa.png?version=424724519608c067b145f2b8993ccd5a) = 1/1 15-30 ![](https://gamepedia.cursecdn.com/terraria_gamepedia/e/ed/Marble_Block.png?version=00e865bd02232184c2c74111c2fc9a50)
 
-![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/a/a1/Meteor_Head.png?version=76122373d7226a84b113c1bc2f74db7f) = 1/5 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/9/9e/Meteorite.png?version=963f9fd3a04555e9bcb270714bb5ea62)
+![](https://gamepedia.cursecdn.com/terraria_gamepedia/a/a1/Meteor_Head.png?version=95f89cabc31b0d4a42de910c82230881) = 1/5 ![](https://gamepedia.cursecdn.com/terraria_gamepedia/9/9e/Meteorite.png?version=1271c689932eaf33df7b30721e8ac764)
 
-![](https://gamepedia.cursecdn.com/terraria_gamepedia/c/c5/Lava_Slime.png?version=674e5632646f688b5ca21b8419bffea9) = 1/7 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/8f/Hellstone.png?version=107a515788ea70307e1542f1654f2d5a)
+![](https://gamepedia.cursecdn.com/terraria_gamepedia/c/c5/Lava_Slime.png?version=674e5632646f688b5ca21b8419bffea9) = 1/7 ![](https://gamepedia.cursecdn.com/terraria_gamepedia/8/8f/Hellstone.png?version=84ca01ad6a48dd8e7e4dc2a3da351b5a)
 
 ![](https://vignette.wikia.nocookie.net/terraria/images/c/c2/Npc_73.gif/revision/latest?cb=20110927013246) = 1/12 ![](https://gamepedia.cursecdn.com/terraria_gamepedia/4/46/Radar.png?version=5828695c0330e3059da4cc5d342f5be9)
 
