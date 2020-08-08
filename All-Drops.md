@@ -4,6 +4,8 @@
 
 ![](https://i.imgur.com/8ZiUUWz.pngg) = 25% ![](https://i.imgur.com/0yWB8ao.png)
 
+![](https://i.imgur.com/QLtmFaz.png) = 100% 40-80 ![](https://i.imgur.com/aa66Cin.png)
+
 ![](https://i.imgur.com/DwfImds.png) = 20% ![](https://i.imgur.com/cTQ39D5.png)
 
 ![](https://i.imgur.com/F0ziSOw.png) = 14.29% ![](https://i.imgur.com/EEKseSJ.png)
