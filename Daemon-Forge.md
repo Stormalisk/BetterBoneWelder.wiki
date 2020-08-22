@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/mKxmP4e.gif) The Daemon forge cannot be found, you must make it using ancient parts, obsidian, and hellstone.
 
-9 ![](https://i.imgur.com/rJ7RDxS.png) = ![](https://i.imgur.com/NXXZn3m.png) Obsidian Workbench
+9 ![](https://i.imgur.com/JOB256p.png) + ![](https://i.imgur.com/EEKseSJ.png) = ![](https://i.imgur.com/NXXZn3m.png) Obsidian Workbench
 
 18 ![](https://i.imgur.com/JOB256p.png) + 2 ![](https://i.imgur.com/EEKseSJ.png) + 10 ![](https://i.imgur.com/wUpxNWW.png) = ![](https://i.imgur.com/tKQvDDf.png) Obsidian Bookcase
 
