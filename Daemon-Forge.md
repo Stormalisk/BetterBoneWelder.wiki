@@ -30,7 +30,7 @@
 
 4 ![](https://i.imgur.com/t6CveYT.png) + 13 ![](https://i.imgur.com/JOB256p.png) + 2 ![](https://i.imgur.com/EEKseSJ.png) + ![](https://i.imgur.com/wUpxNWW.png) = ![](https://i.imgur.com/YiaiNSG.png) Obsidian Piano
 
-12 ![](https://i.imgur.com/JOB256p.png) + 2 ![](https://i.imgur.com/EEKseSJ.png) = ![](https://i.imgur.com/XL7GCE3.png) Obsidian Bathtub
+12 ![](https://i.imgur.com/JOB256p.png) + 2 ![](https://i.imgur.com/EEKseSJ.png) = ![](https://i.imgur.com/rVKwGPx.png) Obsidian Bathtub
 
 2 ![](https://i.imgur.com/rJ7RDxS.png) + 2 ![](https://i.imgur.com/GXy9f8o.png) = ![](https://i.imgur.com/XL7GCE3.png) Obsidian Vase
 
