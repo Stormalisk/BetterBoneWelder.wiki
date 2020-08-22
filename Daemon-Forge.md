@@ -18,7 +18,7 @@
 
 14 ![](https://i.imgur.com/JOB256p.png) + 2 ![](https://i.imgur.com/EEKseSJ.png) = ![](https://i.imgur.com/s9TAEoz.png)
 
-3 ![](https://i.imgur.com/cjxhxZD.png)(or ![](https://i.imgur.com/4XGgalQ.png)) + 6 ![](https://i.imgur.com/AbMJ2mp.png) + 9 ![](https://i.imgur.com/rJ7RDxS.png) = ![](https://i.imgur.com/z7s9aRT.png)
+3 ![](https://i.imgur.com/cjxhxZD.png)(or ![](https://i.imgur.com/4XGgalQ.png)) + 6 ![](https://i.imgur.com/AbMJ2mp.png) + 5 ![](https://i.imgur.com/JOB256p.png) = ![](https://i.imgur.com/z7s9aRT.png)
 
 3 ![](https://i.imgur.com/rJ7RDxS.png) = ![](https://i.imgur.com/O9qCTYX.png)
 
