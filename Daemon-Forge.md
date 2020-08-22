@@ -1,38 +1,56 @@
 ![](https://i.imgur.com/mKxmP4e.gif) The Daemon forge cannot be found, you must make it using ancient parts, obsidian, and hellstone.
 
-9 ![](https://i.imgur.com/rJ7RDxS.png) = ![](https://i.imgur.com/NXXZn3m.png)
+9 ![](https://i.imgur.com/rJ7RDxS.png) = ![](https://i.imgur.com/NXXZn3m.png) Obsidian Workbench
 
-18 ![](https://i.imgur.com/JOB256p.png) + 2 ![](https://i.imgur.com/EEKseSJ.png) + 10 ![](https://i.imgur.com/wUpxNWW.png) = ![](https://i.imgur.com/tKQvDDf.png)
+18 ![](https://i.imgur.com/JOB256p.png) + 2 ![](https://i.imgur.com/EEKseSJ.png) + 10 ![](https://i.imgur.com/wUpxNWW.png) = ![](https://i.imgur.com/tKQvDDf.png) Obsidian Bookcase
 
-4 ![](https://i.imgur.com/JOB256p.png) + ![](https://i.imgur.com/wdrR6wO.png) = ![](https://i.imgur.com/ZuZq06J.png)
+4 ![](https://i.imgur.com/JOB256p.png) + ![](https://i.imgur.com/wdrR6wO.png) = ![](https://i.imgur.com/ZuZq06J.png) Obsidian Candle
 
-5 ![](https://i.imgur.com/JOB256p.png) + 3 ![](https://i.imgur.com/wdrR6wO.png) = ![](https://i.imgur.com/D7inQxQ.png)
+6 ![](https://i.imgur.com/JOB256p.png) + ![](https://i.imgur.com/wdrR6wO.png) = ![](https://i.imgur.com/NRW4Den.png) Obsidian Lantern
 
-4 ![](https://i.imgur.com/JOB256p.png) + 4 ![](https://i.imgur.com/wdrR6wO.png) = ![](https://i.imgur.com/DrkDJqV.png)
+5 ![](https://i.imgur.com/JOB256p.png) + 3 ![](https://i.imgur.com/wdrR6wO.png) = ![](https://i.imgur.com/D7inQxQ.png) Obsidian Candelabra
 
-5 ![](https://i.imgur.com/JOB256p.png) + ![](https://i.imgur.com/wdrR6wO.png) = ![](https://i.imgur.com/mVtHrlT.png)
+4 ![](https://i.imgur.com/JOB256p.png) + 4 ![](https://i.imgur.com/wdrR6wO.png) = ![](https://i.imgur.com/DrkDJqV.png) Obsidian Chandelier
 
-13 ![](https://i.imgur.com/JOB256p.png) + 2 ![](https://i.imgur.com/EEKseSJ.png) + 5 ![](https://i.imgur.com/CVQY9Xy.png) = ![](https://i.imgur.com/OYMeX5T.png)
+5 ![](https://i.imgur.com/JOB256p.png) + ![](https://i.imgur.com/wdrR6wO.png) = ![](https://i.imgur.com/mVtHrlT.png) Obsidian Lamp
 
-4 ![](https://i.imgur.com/JOB256p.png) + 2 ![](https://i.imgur.com/EEKseSJ.png) = ![](https://i.imgur.com/nJy4WPY.png)
+13 ![](https://i.imgur.com/JOB256p.png) + 2 ![](https://i.imgur.com/EEKseSJ.png) + 5 ![](https://i.imgur.com/CVQY9Xy.png) = ![](https://i.imgur.com/OYMeX5T.png) Obsidian Bed
 
-14 ![](https://i.imgur.com/JOB256p.png) + 2 ![](https://i.imgur.com/EEKseSJ.png) = ![](https://i.imgur.com/s9TAEoz.png)
+4 ![](https://i.imgur.com/JOB256p.png) + 2 ![](https://i.imgur.com/EEKseSJ.png) = ![](https://i.imgur.com/nJy4WPY.png) Obsidian Door
 
-3 ![](https://i.imgur.com/cjxhxZD.png)(or ![](https://i.imgur.com/4XGgalQ.png)) + 6 ![](https://i.imgur.com/AbMJ2mp.png) + 5 ![](https://i.imgur.com/JOB256p.png) = ![](https://i.imgur.com/z7s9aRT.png)
+14 ![](https://i.imgur.com/JOB256p.png) + 2 ![](https://i.imgur.com/EEKseSJ.png) = ![](https://i.imgur.com/s9TAEoz.png) Obsidian Dresser
 
-3 ![](https://i.imgur.com/rJ7RDxS.png) = ![](https://i.imgur.com/O9qCTYX.png)
+3 ![](https://i.imgur.com/cjxhxZD.png)(or ![](https://i.imgur.com/4XGgalQ.png)) + 6 ![](https://i.imgur.com/AbMJ2mp.png) + 9 ![](https://i.imgur.com/JOB256p.png) + ![](https://i.imgur.com/EEKseSJ.png) = ![](https://i.imgur.com/z7s9aRT.png) Obsidian Clock
 
-6 ![](https://i.imgur.com/JOB256p.png) + 2 ![](https://i.imgur.com/EEKseSJ.png) = ![](https://i.imgur.com/PQeJ8QG.png)
+3 ![](https://i.imgur.com/rJ7RDxS.png) = ![](https://i.imgur.com/O9qCTYX.png) Obsidian Chair
 
-3 ![](https://i.imgur.com/JOB256p.png) + 2 ![](https://i.imgur.com/EEKseSJ.png) + 2 ![](https://i.imgur.com/EACFJrv.png)
+6 ![](https://i.imgur.com/JOB256p.png) + 2 ![](https://i.imgur.com/EEKseSJ.png) = ![](https://i.imgur.com/PQeJ8QG.png) Obsidian Table
 
-4 ![](https://i.imgur.com/t6CveYT.png) + 13 ![](https://i.imgur.com/JOB256p.png) + 2 ![](https://i.imgur.com/EEKseSJ.png) + ![](https://i.imgur.com/wUpxNWW.png) = ![](https://i.imgur.com/YiaiNSG.png)
+3 ![](https://i.imgur.com/JOB256p.png) + 2 ![](https://i.imgur.com/EEKseSJ.png) + 2 ![](https://i.imgur.com/EACFJrv.png) Obsidian Sofa
 
-12 ![](https://i.imgur.com/JOB256p.png) + 2 ![](https://i.imgur.com/EEKseSJ.png) = ![](https://i.imgur.com/XL7GCE3.png)
+4 ![](https://i.imgur.com/t6CveYT.png) + 13 ![](https://i.imgur.com/JOB256p.png) + 2 ![](https://i.imgur.com/EEKseSJ.png) + ![](https://i.imgur.com/wUpxNWW.png) = ![](https://i.imgur.com/YiaiNSG.png) Obsidian Piano
 
-2 ![](https://i.imgur.com/rJ7RDxS.png) + 2 ![](https://i.imgur.com/GXy9f8o.png) = ![](https://i.imgur.com/XL7GCE3.png)
+12 ![](https://i.imgur.com/JOB256p.png) + 2 ![](https://i.imgur.com/EEKseSJ.png) = ![](https://i.imgur.com/XL7GCE3.png) Obsidian Bathtub
 
-![](https://i.imgur.com/dHzeQPG.png) + 30 ![](https://i.imgur.com/EEKseSJ.png) = ![](https://i.imgur.com/ulnIE5H.png)
+2 ![](https://i.imgur.com/rJ7RDxS.png) + 2 ![](https://i.imgur.com/GXy9f8o.png) = ![](https://i.imgur.com/XL7GCE3.png) Obsidian Vase
+
+![](https://i.imgur.com/dHzeQPG.png) + 30 ![](https://i.imgur.com/EEKseSJ.png) = ![](https://i.imgur.com/ulnIE5H.png) Hellforge
+
+![](https://i.imgur.com/RwU09GT.png) Banners require a loom to be present as well
+
+3 ![](https://i.imgur.com/EACFJrv.png) = ![](https://i.imgur.com/gyXGeYG.png) Hellbound Banner
+
+3 ![](https://i.imgur.com/EACFJrv.png) = ![](https://i.imgur.com/gHKnnE6.png) Hell Hammer Banner
+
+3 ![](https://i.imgur.com/EACFJrv.png) = ![](https://i.imgur.com/NvSFeDq.png) Helltower Banner
+
+3 ![](https://i.imgur.com/EACFJrv.png) = ![](https://i.imgur.com/cBDipCa.png) Lost Hopes Of Man Banner
+
+3 ![](https://i.imgur.com/EACFJrv.png) = ![](https://i.imgur.com/TPQH3ro.png) Obsidian Watcher Banner
+
+3 ![](https://i.imgur.com/EACFJrv.png) = ![](https://i.imgur.com/BmlF2Au.png) Lava Erupts Banner
+
+Daemon Forge can uncraft any bar from vanilla and thorium. These are vanilla examples.
 
 ![](https://i.imgur.com/v8g1UMZ.png) = 3 ![](https://i.imgur.com/mGE7bvL.png)
 
