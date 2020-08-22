@@ -1,191 +1,207 @@
 ![](https://i.imgur.com/MNldKvN.png)
 
-![](https://i.imgur.com/Xk43uzJ.png) + ![](https://i.imgur.com/t6CveYT.png) + 2 ![](https://i.imgur.com/rJ7RDxS.png) =  2 ![](https://i.imgur.com/7jONqma.png)
+![](https://i.imgur.com/RwU09GT.png) Banners require a loom present
 
-![](https://i.imgur.com/eVBhTxV.png) + ![](https://i.imgur.com/t6CveYT.png) + 2 ![](https://i.imgur.com/rJ7RDxS.png) =  2 ![](https://i.imgur.com/8ErSW5O.png)
+3 ![](https://i.imgur.com/CVQY9Xy.png) = ![](https://i.imgur.com/xmhBIvf.png) Marching Bones Banner
 
-![](https://i.imgur.com/dHlVfY7.png) + ![](https://i.imgur.com/t6CveYT.png) + 2 ![](https://i.imgur.com/rJ7RDxS.png) =  2 ![](https://i.imgur.com/PBat2Ax.png)
+3 ![](https://i.imgur.com/CVQY9Xy.png) = ![](https://i.imgur.com/HoXbuHY.png) Necromantic Sign
 
-![](https://i.imgur.com/rfL9hDa.png)(Any) + ![](https://i.imgur.com/t6CveYT.png) = 2 ![](https://i.imgur.com/4xfIoKz.png)
+3 ![](https://i.imgur.com/CVQY9Xy.png) = ![](https://i.imgur.com/jspitim.png) RustedCompany Standard
 
-![](https://i.imgur.com/Z9kYblX.png) (or ![](https://i.imgur.com/z5pPu4O.png)) = 2 ![](https://i.imgur.com/gSxj6Zr.png)
+3 ![](https://i.imgur.com/CVQY9Xy.png) = ![](https://i.imgur.com/gC6ceez.png) Ragged Brotherhood Sigil
 
-![](https://i.imgur.com/cjxhxZD.png) (or ![](https://i.imgur.com/4XGgalQ.png)) = 12 ![](https://i.imgur.com/qfnXxs0.png)
+3 ![](https://i.imgur.com/CVQY9Xy.png) = ![](https://i.imgur.com/qPI7DUi.png) Molten Legion Flag
 
-![](https://i.imgur.com/v8g1UMZ.png) + ![](https://i.imgur.com/RGSd4wI.png) = 24 ![](https://i.imgur.com/8ahiqJv.png)
+3 ![](https://i.imgur.com/CVQY9Xy.png) = ![](https://i.imgur.com/NRnA6C1.png) Diabolic Sigil
 
-![](https://i.imgur.com/7jONqma.png) = 2 ![](https://i.imgur.com/bGdHPya.png)
+![](https://i.imgur.com/t6CveYT.png) + ![](https://i.imgur.com/qJlUFDm.png) = ![](https://i.imgur.com/9AAfxvD.png) Bone Torch
 
-2 ![](https://i.imgur.com/bGdHPya.png) = ![](https://i.imgur.com/7jONqma.png)
+![](https://i.imgur.com/Xk43uzJ.png) + ![](https://i.imgur.com/t6CveYT.png) + 2 ![](https://i.imgur.com/rJ7RDxS.png) =  2 ![](https://i.imgur.com/7jONqma.png) Blue Dungeon Brick
 
-![](https://i.imgur.com/8ErSW5O.png) = 2 ![](https://i.imgur.com/jy32eml.png)
+![](https://i.imgur.com/eVBhTxV.png) + ![](https://i.imgur.com/t6CveYT.png) + 2 ![](https://i.imgur.com/rJ7RDxS.png) =  2 ![](https://i.imgur.com/8ErSW5O.png) Green Dungeon Brick
 
-2 ![](https://i.imgur.com/jy32eml.png) = ![](https://i.imgur.com/8ErSW5O.png)
+![](https://i.imgur.com/dHlVfY7.png) + ![](https://i.imgur.com/t6CveYT.png) + 2 ![](https://i.imgur.com/rJ7RDxS.png) =  2 ![](https://i.imgur.com/PBat2Ax.png) Pink Dungeon Brick
 
-![](https://i.imgur.com/PBat2Ax.png) = 2 ![](https://i.imgur.com/Jlugjf9.png)
+Note that the four special platforms cannot be uncrafted unlike the others
 
-2 ![](https://i.imgur.com/Jlugjf9.png) = ![](https://i.imgur.com/PBat2Ax.png)
+![](https://i.imgur.com/rfL9hDa.png)(Any) + ![](https://i.imgur.com/t6CveYT.png) = 2 ![](https://i.imgur.com/4xfIoKz.png) Dungeon Shelf
 
-![](https://i.imgur.com/7jONqma.png) = 4 ![](https://i.imgur.com/7xcgC7z.png)
+![](https://i.imgur.com/Z9kYblX.png) (or ![](https://i.imgur.com/z5pPu4O.png)) = 2 ![](https://i.imgur.com/gSxj6Zr.png) Wood Shelf
 
-4 ![](https://i.imgur.com/7xcgC7z.png) = ![](https://i.imgur.com/7jONqma.png)
+![](https://i.imgur.com/cjxhxZD.png) (or ![](https://i.imgur.com/4XGgalQ.png)) = 12 ![](https://i.imgur.com/qfnXxs0.png) Metal Shelf
 
-![](https://i.imgur.com/7jONqma.png) = 4 ![](https://i.imgur.com/uADS6bk.png)
+![](https://i.imgur.com/v8g1UMZ.png) + ![](https://i.imgur.com/RGSd4wI.png) = 24 ![](https://i.imgur.com/8ahiqJv.png) Brass Shelf
 
-4 ![](https://i.imgur.com/uADS6bk.png) = ![](https://i.imgur.com/7jONqma.png)
+![](https://i.imgur.com/7jONqma.png) = 2 ![](https://i.imgur.com/bGdHPya.png) Blue Dungeon Brick Platform
 
-![](https://i.imgur.com/7jONqma.png) = 4 ![](https://i.imgur.com/pyfSKEa.png)
+2 ![](https://i.imgur.com/bGdHPya.png) = ![](https://i.imgur.com/7jONqma.png) Blue Dungeon Brick
 
-4 ![](https://i.imgur.com/pyfSKEa.png) = ![](https://i.imgur.com/7jONqma.png)
+![](https://i.imgur.com/8ErSW5O.png) = 2 ![](https://i.imgur.com/jy32eml.png) Green Dungeon Brick Platform
 
-![](https://i.imgur.com/8ErSW5O.png) = 4 ![](https://i.imgur.com/qrQEY03.png)
+2 ![](https://i.imgur.com/jy32eml.png) = ![](https://i.imgur.com/8ErSW5O.png) Green Dungeon Brick
 
-4 ![](https://i.imgur.com/qrQEY03.png) = ![](https://i.imgur.com/8ErSW5O.png)
+![](https://i.imgur.com/PBat2Ax.png) = 2 ![](https://i.imgur.com/Jlugjf9.png) Pink Dungeon Brick Platform
 
-![](https://i.imgur.com/8ErSW5O.png) = 4 ![](https://i.imgur.com/SUjAsqo.png)
+2 ![](https://i.imgur.com/Jlugjf9.png) = ![](https://i.imgur.com/PBat2Ax.png) Pink Dungeon Brick
 
-4 ![](https://i.imgur.com/SUjAsqo.png) = ![](https://i.imgur.com/8ErSW5O.png)
+![](https://i.imgur.com/7jONqma.png) = 4 ![](https://i.imgur.com/7xcgC7z.png) Blue Dungeon Brick Wall
 
-![](https://i.imgur.com/8ErSW5O.png) = 4 ![](https://i.imgur.com/PY58PvI.png)
+4 ![](https://i.imgur.com/7xcgC7z.png) = ![](https://i.imgur.com/7jONqma.png) Blue Dungeon Brick
 
-4 ![](https://i.imgur.com/PY58PvI.png) = ![](https://i.imgur.com/8ErSW5O.png)
+![](https://i.imgur.com/7jONqma.png) = 4 ![](https://i.imgur.com/uADS6bk.png) Blue Dungeon Slab Wall
 
-![](https://i.imgur.com/PBat2Ax.png) = 4 ![](https://i.imgur.com/kob4K8m.png)
+4 ![](https://i.imgur.com/uADS6bk.png) = ![](https://i.imgur.com/7jONqma.png) Blue Dungeon Brick
 
-4 ![](https://i.imgur.com/kob4K8m.png) = ![](https://i.imgur.com/PBat2Ax.png)
+![](https://i.imgur.com/7jONqma.png) = 4 ![](https://i.imgur.com/pyfSKEa.png)  Blue Dungeon Tiled Wall
 
-![](https://i.imgur.com/PBat2Ax.png) = 4 ![](https://i.imgur.com/d1aFh3d.png)
+4 ![](https://i.imgur.com/pyfSKEa.png) = ![](https://i.imgur.com/7jONqma.png) Blue Dungeon Brick
 
-4 ![](https://i.imgur.com/d1aFh3d.png) = ![](https://i.imgur.com/PBat2Ax.png)
+![](https://i.imgur.com/8ErSW5O.png) = 4 ![](https://i.imgur.com/qrQEY03.png) Green Dungeon Brick Wall
 
-![](https://i.imgur.com/PBat2Ax.png) = 4 ![](https://i.imgur.com/CIANrDt.png)
+4 ![](https://i.imgur.com/qrQEY03.png) = ![](https://i.imgur.com/8ErSW5O.png) Green Dungeon Brick
 
-4 ![](https://i.imgur.com/CIANrDt.png) = ![](https://i.imgur.com/PBat2Ax.png)
+![](https://i.imgur.com/8ErSW5O.png) = 4 ![](https://i.imgur.com/SUjAsqo.png) Green Dungeon Slab Wall
 
-10 ![](https://i.imgur.com/7jONqma.png) = ![](https://i.imgur.com/9FROt8C.png)
+4 ![](https://i.imgur.com/SUjAsqo.png) = ![](https://i.imgur.com/8ErSW5O.png) Green Dungeon Brick
 
-10 ![](https://i.imgur.com/8ErSW5O.png) = ![](https://i.imgur.com/7JyZGhI.png)
+![](https://i.imgur.com/8ErSW5O.png) = 4 ![](https://i.imgur.com/PY58PvI.png) Green Dungeon Tiled Wall
 
-10 ![](https://i.imgur.com/PBat2Ax.png) = ![](https://i.imgur.com/UOBK5TX.png)
+4 ![](https://i.imgur.com/PY58PvI.png) = ![](https://i.imgur.com/8ErSW5O.png) Green Dungeon Brick
 
-10 ![](https://i.imgur.com/Z9kYblX.png) (or ![](https://i.imgur.com/z5pPu4O.png)) = ![](https://i.imgur.com/5BtjbHh.png)
+![](https://i.imgur.com/PBat2Ax.png) = 4 ![](https://i.imgur.com/kob4K8m.png) Pink Dungeon Brick Wall
 
-20 ![](https://i.imgur.com/7jONqma.png) + 10 ![](https://i.imgur.com/wUpxNWW.png)  = ![](https://i.imgur.com/WvoR2lc.png)
+4 ![](https://i.imgur.com/kob4K8m.png) = ![](https://i.imgur.com/PBat2Ax.png) Pink Dungeon Brick
 
-20 ![](https://i.imgur.com/8ErSW5O.png) + 10 ![](https://i.imgur.com/wUpxNWW.png)  = ![](https://i.imgur.com/SQPxke5.png)
+![](https://i.imgur.com/PBat2Ax.png) = 4 ![](https://i.imgur.com/d1aFh3d.png) Pink Dungeon Slab Wall
 
-20 ![](https://i.imgur.com/PBat2Ax.png) + 10 ![](https://i.imgur.com/wUpxNWW.png)  = ![](https://i.imgur.com/qSIq1Vr.png)
+4 ![](https://i.imgur.com/d1aFh3d.png) = ![](https://i.imgur.com/PBat2Ax.png) Pink Dungeon Brick
 
-20 ![](https://i.imgur.com/Z9kYblX.png) (or ![](https://i.imgur.com/z5pPu4O.png)) + 10 ![](https://i.imgur.com/wUpxNWW.png) = ![](https://i.imgur.com/43ZmIeY.png)
+![](https://i.imgur.com/PBat2Ax.png) = 4 ![](https://i.imgur.com/CIANrDt.png) Pink Dungeon Tiled Wall
 
-4 ![](https://i.imgur.com/7jONqma.png) + ![](https://i.imgur.com/9AAfxvD.png)  = ![](https://i.imgur.com/cpGCrgq.png)
+4 ![](https://i.imgur.com/CIANrDt.png) = ![](https://i.imgur.com/PBat2Ax.png) Pink Dungeon Brick
 
-4 ![](https://i.imgur.com/8ErSW5O.png) + ![](https://i.imgur.com/9AAfxvD.png) = ![](https://i.imgur.com/kdLBzSY.png)
+10 ![](https://i.imgur.com/7jONqma.png) = ![](https://i.imgur.com/9FROt8C.png) Blue Dungeon Workbench
 
-4 ![](https://i.imgur.com/PBat2Ax.png) + ![](https://i.imgur.com/9AAfxvD.png)  = ![](https://i.imgur.com/7ievpB5.png)
+10 ![](https://i.imgur.com/8ErSW5O.png) = ![](https://i.imgur.com/7JyZGhI.png) Green Dungeon Workbench
 
-5 ![](https://i.imgur.com/7jONqma.png) + 3 ![](https://i.imgur.com/9AAfxvD.png)  = ![](https://i.imgur.com/M8ia2YQ.png)
+10 ![](https://i.imgur.com/PBat2Ax.png) = ![](https://i.imgur.com/UOBK5TX.png) Pink Dungeon Workbench
 
-5 ![](https://i.imgur.com/8ErSW5O.png) + 3 ![](https://i.imgur.com/9AAfxvD.png) = ![](https://i.imgur.com/F4JjBdt.png)
+10 ![](https://i.imgur.com/Z9kYblX.png) (or ![](https://i.imgur.com/z5pPu4O.png)) = ![](https://i.imgur.com/5BtjbHh.png) Gothic Workbench
 
-5 ![](https://i.imgur.com/PBat2Ax.png) + 3 ![](https://i.imgur.com/9AAfxvD.png)  = ![](https://i.imgur.com/Ut47kzW.png)
+20 ![](https://i.imgur.com/7jONqma.png) + 10 ![](https://i.imgur.com/wUpxNWW.png)  = ![](https://i.imgur.com/WvoR2lc.png) Blue Dungeon Bookcase
 
-4 ![](https://i.imgur.com/7jONqma.png) + 4 ![](https://i.imgur.com/9AAfxvD.png)  = ![](https://i.imgur.com/CHtnwcn.png)
+20 ![](https://i.imgur.com/8ErSW5O.png) + 10 ![](https://i.imgur.com/wUpxNWW.png)  = ![](https://i.imgur.com/SQPxke5.png) Green Dungeon Bookcase
 
-4 ![](https://i.imgur.com/8ErSW5O.png) + 4 ![](https://i.imgur.com/9AAfxvD.png) = ![](https://i.imgur.com/TfS3uI1.png)
+20 ![](https://i.imgur.com/PBat2Ax.png) + 10 ![](https://i.imgur.com/wUpxNWW.png)  = ![](https://i.imgur.com/qSIq1Vr.png) Pink Dungeon Bookcase
 
-4 ![](https://i.imgur.com/PBat2Ax.png) + 4 ![](https://i.imgur.com/9AAfxvD.png)  = ![](https://i.imgur.com/MTsiEef.png)
+20 ![](https://i.imgur.com/Z9kYblX.png) (or ![](https://i.imgur.com/z5pPu4O.png)) + 10 ![](https://i.imgur.com/wUpxNWW.png) = ![](https://i.imgur.com/43ZmIeY.png) Gothic Bookcase
 
-5 ![](https://i.imgur.com/7jONqma.png) + ![](https://i.imgur.com/9AAfxvD.png)  = ![](https://i.imgur.com/tUDJYQh.png)
+4 ![](https://i.imgur.com/7jONqma.png) + ![](https://i.imgur.com/9AAfxvD.png)  = ![](https://i.imgur.com/cpGCrgq.png) Blue Dungeon Candle
 
-5 ![](https://i.imgur.com/8ErSW5O.png) + ![](https://i.imgur.com/9AAfxvD.png) = ![](https://i.imgur.com/W5zbmVt.png)
+4 ![](https://i.imgur.com/8ErSW5O.png) + ![](https://i.imgur.com/9AAfxvD.png) = ![](https://i.imgur.com/kdLBzSY.png) Green Dungeon Candle
 
-5 ![](https://i.imgur.com/PBat2Ax.png) + ![](https://i.imgur.com/9AAfxvD.png)  = ![](https://i.imgur.com/y4mJFpI.png)
+4 ![](https://i.imgur.com/PBat2Ax.png) + ![](https://i.imgur.com/9AAfxvD.png)  = ![](https://i.imgur.com/7ievpB5.png) Pink Dungeon Candle
 
-2 ![](https://i.imgur.com/MnY2b4T.png) + ![](https://i.imgur.com/AbMJ2mp.png) + ![](https://i.imgur.com/Gwgr93o.png)
+5 ![](https://i.imgur.com/7jONqma.png) + 3 ![](https://i.imgur.com/9AAfxvD.png)  = ![](https://i.imgur.com/M8ia2YQ.png) Blue Dungeon Candelabra
 
-![](https://i.imgur.com/v8g1UMZ.png) + ![](https://i.imgur.com/RGSd4wI.png) + 2 ![](https://i.imgur.com/AbMJ2mp.png) + 2 ![](https://i.imgur.com/qJlUFDm.png) = 2 ![](https://i.imgur.com/s4pThRk.png)
+5 ![](https://i.imgur.com/8ErSW5O.png) + 3 ![](https://i.imgur.com/9AAfxvD.png) = ![](https://i.imgur.com/F4JjBdt.png) Blue Dungeon Candelabra
 
-![](https://i.imgur.com/cjxhxZD.png) (or ![](https://i.imgur.com/4XGgalQ.png)) + ![](https://i.imgur.com/AbMJ2mp.png) + ![](https://i.imgur.com/qJlUFDm.png) = ![](https://i.imgur.com/yZrvnwA.png)
+5 ![](https://i.imgur.com/PBat2Ax.png) + 3 ![](https://i.imgur.com/9AAfxvD.png)  = ![](https://i.imgur.com/Ut47kzW.png) Blue Dungeon Candelabra
 
-![](https://i.imgur.com/cjxhxZD.png) (or ![](https://i.imgur.com/4XGgalQ.png)) + ![](https://i.imgur.com/AbMJ2mp.png) + ![](https://i.imgur.com/qJlUFDm.png) = ![](https://i.imgur.com/1q6RRrm.png)
+4 ![](https://i.imgur.com/7jONqma.png) + 4 ![](https://i.imgur.com/9AAfxvD.png)  = ![](https://i.imgur.com/CHtnwcn.png) Blue Dungeon Chandelier
 
-4 ![](https://i.imgur.com/MnY2b4T.png) + 4 ![](https://i.imgur.com/pMaHXL9.png) + 4 ![](https://i.imgur.com/AbMJ2mp.png) + ![](https://i.imgur.com/nD12jXc.png) =  4 ![](https://i.imgur.com/uFmgMvK.png)
+4 ![](https://i.imgur.com/8ErSW5O.png) + 4 ![](https://i.imgur.com/9AAfxvD.png) = ![](https://i.imgur.com/TfS3uI1.png) Green Dungeon Chandelier
 
-![](https://i.imgur.com/MnY2b4T.png) + ![](https://i.imgur.com/EEKseSJ.png) + ![](https://i.imgur.com/AbMJ2mp.png) + ![](https://i.imgur.com/qJlUFDm.png) = ![](https://i.imgur.com/jtt2QRO.png)
+4 ![](https://i.imgur.com/PBat2Ax.png) + 4 ![](https://i.imgur.com/9AAfxvD.png)  = ![](https://i.imgur.com/MTsiEef.png) Pink Dungeon Chandelier
 
-![](https://i.imgur.com/cjxhxZD.png) (or ![](https://i.imgur.com/4XGgalQ.png)) + ![](https://i.imgur.com/pMaHXL9.png) + ![](https://i.imgur.com/CVQY9Xy.png) + ![](https://i.imgur.com/qJlUFDm.png) = ![](https://i.imgur.com/aSkl7Rj.png)
+5 ![](https://i.imgur.com/7jONqma.png) + ![](https://i.imgur.com/9AAfxvD.png)  = ![](https://i.imgur.com/tUDJYQh.png) Blue Dungeon Lamp
 
-4 ![](https://i.imgur.com/MnY2b4T.png) + 50 ![](https://i.imgur.com/t6CveYT.png) = ![](https://i.imgur.com/4oIBXO1.png)
+5 ![](https://i.imgur.com/8ErSW5O.png) + ![](https://i.imgur.com/9AAfxvD.png) = ![](https://i.imgur.com/W5zbmVt.png) Green Dungeon Lamp
 
-4 ![](https://i.imgur.com/MnY2b4T.png) + 50 ![](https://i.imgur.com/t6CveYT.png) = ![](https://i.imgur.com/4j2b0ec.png)
+5 ![](https://i.imgur.com/PBat2Ax.png) + ![](https://i.imgur.com/9AAfxvD.png)  = ![](https://i.imgur.com/y4mJFpI.png) Pink Dungeon Lamp
 
-14 ![](https://i.imgur.com/Z9kYblX.png) (or ![](https://i.imgur.com/z5pPu4O.png)) + 50 ![](https://i.imgur.com/t6CveYT.png) = ![](https://i.imgur.com/Tp8mOp7.png)
+2 ![](https://i.imgur.com/MnY2b4T.png) + ![](https://i.imgur.com/AbMJ2mp.png) + ![](https://i.imgur.com/Gwgr93o.png) Chain Lantern
 
-15 ![](https://i.imgur.com/7jONqma.png) + 5 ![](https://i.imgur.com/CVQY9Xy.png) = ![](https://i.imgur.com/gsBdfDs.png)
+![](https://i.imgur.com/v8g1UMZ.png) + ![](https://i.imgur.com/RGSd4wI.png) + 2 ![](https://i.imgur.com/AbMJ2mp.png) + 2 ![](https://i.imgur.com/qJlUFDm.png) = 2 ![](https://i.imgur.com/s4pThRk.png) Brass Lantern
 
-15 ![](https://i.imgur.com/8ErSW5O.png) + 5 ![](https://i.imgur.com/CVQY9Xy.png) = ![](https://i.imgur.com/00Onxz8.png)
+![](https://i.imgur.com/cjxhxZD.png) (or ![](https://i.imgur.com/4XGgalQ.png)) + ![](https://i.imgur.com/AbMJ2mp.png) + ![](https://i.imgur.com/qJlUFDm.png) = ![](https://i.imgur.com/yZrvnwA.png) Caged Lantern
 
-15 ![](https://i.imgur.com/PBat2Ax.png) + 5 ![](https://i.imgur.com/CVQY9Xy.png) = ![](https://i.imgur.com/uW6z7nY.png)
+![](https://i.imgur.com/cjxhxZD.png) (or ![](https://i.imgur.com/4XGgalQ.png)) + ![](https://i.imgur.com/AbMJ2mp.png) + ![](https://i.imgur.com/qJlUFDm.png) = ![](https://i.imgur.com/1q6RRrm.png) Carriage Lantern
 
-6 ![](https://i.imgur.com/rfL9hDa.png) = ![](https://i.imgur.com/t65eiLi.png)
+4 ![](https://i.imgur.com/MnY2b4T.png) + 4 ![](https://i.imgur.com/pMaHXL9.png) + 4 ![](https://i.imgur.com/AbMJ2mp.png) + ![](https://i.imgur.com/nD12jXc.png) =  4 ![](https://i.imgur.com/uFmgMvK.png) Alchemy Lantern
 
-6 ![](https://i.imgur.com/7jONqma.png) = ![](https://i.imgur.com/XCkoEUJ.png)
+![](https://i.imgur.com/MnY2b4T.png) + ![](https://i.imgur.com/EEKseSJ.png) + ![](https://i.imgur.com/AbMJ2mp.png) + ![](https://i.imgur.com/qJlUFDm.png) = ![](https://i.imgur.com/jtt2QRO.png) Diablost Lamp
 
-6 ![](https://i.imgur.com/8ErSW5O.png) = ![](https://i.imgur.com/L4HUtSw.png)
+![](https://i.imgur.com/cjxhxZD.png) (or ![](https://i.imgur.com/4XGgalQ.png)) + ![](https://i.imgur.com/pMaHXL9.png) + ![](https://i.imgur.com/CVQY9Xy.png) + ![](https://i.imgur.com/qJlUFDm.png) = ![](https://i.imgur.com/aSkl7Rj.png) Oil Rag Sconse
 
-6 ![](https://i.imgur.com/PBat2Ax.png) = ![](https://i.imgur.com/47ZYfIq.png)
+4 ![](https://i.imgur.com/MnY2b4T.png) + 50 ![](https://i.imgur.com/t6CveYT.png) = ![](https://i.imgur.com/4oIBXO1.png) Wall Skeleton
 
-16 ![](https://i.imgur.com/7jONqma.png) = ![](https://i.imgur.com/YPAphBx.png)
+4 ![](https://i.imgur.com/MnY2b4T.png) + 50 ![](https://i.imgur.com/t6CveYT.png) = ![](https://i.imgur.com/4j2b0ec.png) Hanging Skeleton
 
-16 ![](https://i.imgur.com/8ErSW5O.png) = ![](https://i.imgur.com/OqnqIV7.png)
+14 ![](https://i.imgur.com/Z9kYblX.png) (or ![](https://i.imgur.com/z5pPu4O.png)) + 50 ![](https://i.imgur.com/t6CveYT.png) = ![](https://i.imgur.com/Tp8mOp7.png) Catacomb
 
-16 ![](https://i.imgur.com/PBat2Ax.png) = ![](https://i.imgur.com/78iHDTd.png)
+15 ![](https://i.imgur.com/7jONqma.png) + 5 ![](https://i.imgur.com/CVQY9Xy.png) = ![](https://i.imgur.com/gsBdfDs.png) Blue Dungeon Bed
 
+15 ![](https://i.imgur.com/8ErSW5O.png) + 5 ![](https://i.imgur.com/CVQY9Xy.png) = ![](https://i.imgur.com/00Onxz8.png) Green Dungeon Bed
 
+15 ![](https://i.imgur.com/PBat2Ax.png) + 5 ![](https://i.imgur.com/CVQY9Xy.png) = ![](https://i.imgur.com/uW6z7nY.png) Pink Dungeon Bed
 
-3 ![](https://i.imgur.com/cjxhxZD.png) (or ![](https://i.imgur.com/4XGgalQ.png)) + 6 ![](https://i.imgur.com/AbMJ2mp.png) + 10 ![](https://i.imgur.com/7jONqma.png) = ![](https://i.imgur.com/0C78xST.png)
+6 ![](https://i.imgur.com/rfL9hDa.png) = ![](https://i.imgur.com/t65eiLi.png) Dungeon Door
 
-3 ![](https://i.imgur.com/cjxhxZD.png) (or ![](https://i.imgur.com/4XGgalQ.png)) + 6 ![](https://i.imgur.com/AbMJ2mp.png) + 10 ![](https://i.imgur.com/8ErSW5O.png) = ![](https://i.imgur.com/46Sc31G.png)
+6 ![](https://i.imgur.com/7jONqma.png) = ![](https://i.imgur.com/XCkoEUJ.png) Blue Dungeon Door
 
-3 ![](https://i.imgur.com/cjxhxZD.png) (or ![](https://i.imgur.com/4XGgalQ.png)) + 6 ![](https://i.imgur.com/AbMJ2mp.png) + 10 ![](https://i.imgur.com/PBat2Ax.png) = ![](https://i.imgur.com/VwXKTuE.png)
+6 ![](https://i.imgur.com/8ErSW5O.png) = ![](https://i.imgur.com/L4HUtSw.png) Green Dungeon Door
 
-4 ![](https://i.imgur.com/7jONqma.png) = ![](https://i.imgur.com/7EACx2P.png)
+6 ![](https://i.imgur.com/PBat2Ax.png) = ![](https://i.imgur.com/47ZYfIq.png) Pink Dungeon Door
 
-4 ![](https://i.imgur.com/8ErSW5O.png) = ![](https://i.imgur.com/S2f7mbx.png)
+16 ![](https://i.imgur.com/7jONqma.png) = ![](https://i.imgur.com/YPAphBx.png) Blue Dungeon Dresser
 
-4 ![](https://i.imgur.com/PBat2Ax.png) = ![](https://i.imgur.com/uTvyRI0.png)
+16 ![](https://i.imgur.com/8ErSW5O.png) = ![](https://i.imgur.com/OqnqIV7.png) Green Dungeon Dresser
 
-4 ![](https://i.imgur.com/Z9kYblX.png) (or ![](https://i.imgur.com/z5pPu4O.png)) = ![](https://i.imgur.com/0tnsFx5.png)
+16 ![](https://i.imgur.com/PBat2Ax.png) = ![](https://i.imgur.com/78iHDTd.png) Pink Dungeon Dresser
 
-8 ![](https://i.imgur.com/7jONqma.png) = ![](https://i.imgur.com/0VmzzkS.png)
+3 ![](https://i.imgur.com/cjxhxZD.png) (or ![](https://i.imgur.com/4XGgalQ.png)) + 6 ![](https://i.imgur.com/AbMJ2mp.png) + 10 ![](https://i.imgur.com/7jONqma.png) = ![](https://i.imgur.com/0C78xST.png) Blue Dungeon Clock
 
-8 ![](https://i.imgur.com/8ErSW5O.png) = ![](https://i.imgur.com/pdIbHrQ.png)
+3 ![](https://i.imgur.com/cjxhxZD.png) (or ![](https://i.imgur.com/4XGgalQ.png)) + 6 ![](https://i.imgur.com/AbMJ2mp.png) + 10 ![](https://i.imgur.com/8ErSW5O.png) = ![](https://i.imgur.com/46Sc31G.png) Green Dungeon Clock
 
-8 ![](https://i.imgur.com/PBat2Ax.png) = ![](https://i.imgur.com/oyMZHDy.png)
+3 ![](https://i.imgur.com/cjxhxZD.png) (or ![](https://i.imgur.com/4XGgalQ.png)) + 6 ![](https://i.imgur.com/AbMJ2mp.png) + 10 ![](https://i.imgur.com/PBat2Ax.png) = ![](https://i.imgur.com/VwXKTuE.png) Pink Dungeon Clock
 
-8 ![](https://i.imgur.com/Z9kYblX.png) (or ![](https://i.imgur.com/z5pPu4O.png)) = ![](https://i.imgur.com/xX4Km3B.png)
+4 ![](https://i.imgur.com/7jONqma.png) = ![](https://i.imgur.com/7EACx2P.png) Blue Dungeon Chair
 
-5 ![](https://i.imgur.com/7jONqma.png) + 2 ![](https://i.imgur.com/CVQY9Xy.png) = ![](https://i.imgur.com/xtuetqP.png)
+4 ![](https://i.imgur.com/8ErSW5O.png) = ![](https://i.imgur.com/S2f7mbx.png) Green Dungeon Chair
 
-5 ![](https://i.imgur.com/8ErSW5O.png) + 2 ![](https://i.imgur.com/CVQY9Xy.png) = ![](https://i.imgur.com/lWgINlN.png)
+4 ![](https://i.imgur.com/PBat2Ax.png) = ![](https://i.imgur.com/uTvyRI0.png) Pink Dungeon Chair
 
-5 ![](https://i.imgur.com/PBat2Ax.png) + 2 ![](https://i.imgur.com/CVQY9Xy.png) = ![](https://i.imgur.com/CFtGbX1.png)
+4 ![](https://i.imgur.com/Z9kYblX.png) (or ![](https://i.imgur.com/z5pPu4O.png)) = ![](https://i.imgur.com/0tnsFx5.png) Gothic Chair
 
-4 ![](https://i.imgur.com/t6CveYT.png) + 10 ![](https://i.imgur.com/7jONqma.png) + ![](https://i.imgur.com/wUpxNWW.png) = ![](https://i.imgur.com/GvMcEEm.png)
+8 ![](https://i.imgur.com/7jONqma.png) = ![](https://i.imgur.com/0VmzzkS.png) Blue Dungeon Table
 
-4 ![](https://i.imgur.com/t6CveYT.png) + 10 ![](https://i.imgur.com/8ErSW5O.png) + ![](https://i.imgur.com/wUpxNWW.png) = ![](https://i.imgur.com/cozPQwH.png)
+8 ![](https://i.imgur.com/8ErSW5O.png) = ![](https://i.imgur.com/pdIbHrQ.png) Green Dungeon Table
 
-4 ![](https://i.imgur.com/t6CveYT.png) + 10 ![](https://i.imgur.com/PBat2Ax.png) + ![](https://i.imgur.com/wUpxNWW.png) = ![](https://i.imgur.com/36sG23e.png)
+8 ![](https://i.imgur.com/PBat2Ax.png) = ![](https://i.imgur.com/oyMZHDy.png) Pink Dungeon Table
 
-14 ![](https://i.imgur.com/7jONqma.png) = ![](https://i.imgur.com/DwnaUvS.png)
+8 ![](https://i.imgur.com/Z9kYblX.png) (or ![](https://i.imgur.com/z5pPu4O.png)) = ![](https://i.imgur.com/xX4Km3B.png) Gothic Table
 
-14 ![](https://i.imgur.com/8ErSW5O.png) = ![](https://i.imgur.com/NCs8UKy.png)
+5 ![](https://i.imgur.com/7jONqma.png) + 2 ![](https://i.imgur.com/CVQY9Xy.png) = ![](https://i.imgur.com/xtuetqP.png) Blue Dungeon Sofa
 
-14 ![](https://i.imgur.com/PBat2Ax.png) = ![](https://i.imgur.com/qDnQrXc.png)
+5 ![](https://i.imgur.com/8ErSW5O.png) + 2 ![](https://i.imgur.com/CVQY9Xy.png) = ![](https://i.imgur.com/lWgINlN.png) Green Dungeon Sofa
 
-4 ![](https://i.imgur.com/7jONqma.png) + 2 ![](https://i.imgur.com/GXy9f8o.png) = ![](https://i.imgur.com/PrtDLAV.png)
+5 ![](https://i.imgur.com/PBat2Ax.png) + 2 ![](https://i.imgur.com/CVQY9Xy.png) = ![](https://i.imgur.com/CFtGbX1.png) Pink Dungeon Sofa
 
-4 ![](https://i.imgur.com/8ErSW5O.png) + 2 ![](https://i.imgur.com/GXy9f8o.png) = ![](https://i.imgur.com/K4J0kml.png)
+4 ![](https://i.imgur.com/t6CveYT.png) + 10 ![](https://i.imgur.com/7jONqma.png) + ![](https://i.imgur.com/wUpxNWW.png) = ![](https://i.imgur.com/GvMcEEm.png) Blue Dungeon Piano
 
-4 ![](https://i.imgur.com/PBat2Ax.png) + 2 ![](https://i.imgur.com/GXy9f8o.png) = ![](https://i.imgur.com/xWPuzl0.png)
+4 ![](https://i.imgur.com/t6CveYT.png) + 10 ![](https://i.imgur.com/8ErSW5O.png) + ![](https://i.imgur.com/wUpxNWW.png) = ![](https://i.imgur.com/cozPQwH.png) Green Dungeon Piano
+
+4 ![](https://i.imgur.com/t6CveYT.png) + 10 ![](https://i.imgur.com/PBat2Ax.png) + ![](https://i.imgur.com/wUpxNWW.png) = ![](https://i.imgur.com/36sG23e.png) Pink Dungeon Piano
+
+14 ![](https://i.imgur.com/7jONqma.png) = ![](https://i.imgur.com/DwnaUvS.png) Blue Dungeon Bathtub
+
+14 ![](https://i.imgur.com/8ErSW5O.png) = ![](https://i.imgur.com/NCs8UKy.png) Green Dungeon Bathtub
+
+14 ![](https://i.imgur.com/PBat2Ax.png) = ![](https://i.imgur.com/qDnQrXc.png) Pink Dungeon Bathtub
+
+4 ![](https://i.imgur.com/7jONqma.png) + 2 ![](https://i.imgur.com/GXy9f8o.png) = ![](https://i.imgur.com/PrtDLAV.png) Blue Dungeon Vase
+
+4 ![](https://i.imgur.com/8ErSW5O.png) + 2 ![](https://i.imgur.com/GXy9f8o.png) = ![](https://i.imgur.com/K4J0kml.png) Green Dungeon Vase
+
+4 ![](https://i.imgur.com/PBat2Ax.png) + 2 ![](https://i.imgur.com/GXy9f8o.png) = ![](https://i.imgur.com/xWPuzl0.png) Pink Dungeon Vase
