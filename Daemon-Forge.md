@@ -32,7 +32,7 @@
 
 12 ![](https://i.imgur.com/JOB256p.png) + 2 ![](https://i.imgur.com/EEKseSJ.png) = ![](https://i.imgur.com/rVKwGPx.png) Obsidian Bathtub
 
-2 ![](https://i.imgur.com/rJ7RDxS.png) + 2 ![](https://i.imgur.com/GXy9f8o.png) = ![](https://i.imgur.com/XL7GCE3.png) Obsidian Vase
+2 ![](https://i.imgur.com/JOB256p.png) + ![](https://i.imgur.com/EEKseSJ.png) + 2 ![](https://i.imgur.com/GXy9f8o.png) = ![](https://i.imgur.com/XL7GCE3.png) Obsidian Vase
 
 ![](https://i.imgur.com/dHzeQPG.png) + 30 ![](https://i.imgur.com/EEKseSJ.png) = ![](https://i.imgur.com/ulnIE5H.png) Hellforge
 
