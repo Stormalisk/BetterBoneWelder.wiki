@@ -32,7 +32,7 @@
 
 3 ![](https://i.imgur.com/CG6QERY.png) + 20 ![](https://i.imgur.com/cjxhxZD.png) (or ![](https://i.imgur.com/4XGgalQ.png)) + 4 ![](https://i.imgur.com/AbMJ2mp.png) = ![](https://i.imgur.com/xNqNMlL.png) Solidifier
 
-3 ![](https://i.imgur.com/CG6QERY.png) + 20 ![](https://i.imgur.com/cjxhxZD.png) (or ![](https://i.imgur.com/4XGgalQ.png)) + 8 ![](https://i.imgur.com/dDcWDTl.png) = ![](https://i.imgur.com/yBG7JX6.png) Extractinator
+3 ![](https://i.imgur.com/CG6QERY.png) + 20 ![](https://i.imgur.com/cjxhxZD.png) (or ![](https://i.imgur.com/4XGgalQ.png)) + 8 ![](https://i.imgur.com/HuFvwgz.png) = ![](https://i.imgur.com/dDcWDTl.png) Extractinator
 
 3 ![](https://i.imgur.com/CG6QERY.png) + 10 ![](https://i.imgur.com/cjxhxZD.png) + 10 ![](https://i.imgur.com/4XGgalQ.png) + 4 ![](https://i.imgur.com/cL1cPTb.png)(Any) = ![](https://i.imgur.com/b24nAQY.png) Blend-O-Matic
 
