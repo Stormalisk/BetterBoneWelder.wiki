@@ -58,15 +58,15 @@
 
 10 ![](https://i.imgur.com/rJ7RDxS.png) = ![](https://i.imgur.com/nUDRiVy.png) Obelisk
 
-6 ![](https://i.imgur.com/rJ7RDxS.png) + 2 ![](https://i.imgur.com/yROmAF4.png) = ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/0/0a/Golden_Tombstone.png?version=eedb2c998a1bcc63466b9314a55e9c03) Golden Tombstone
+6 ![](https://i.imgur.com/rJ7RDxS.png) + 2 ![](https://i.imgur.com/yROmAF4.png) = ![](https://i.imgur.com/r9uN41x.png) Golden Tombstone
 
-6 ![](https://i.imgur.com/rJ7RDxS.png) + 2 ![](https://i.imgur.com/yROmAF4.png) = ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/2/27/Golden_Headstone.png?version=7396972d3804cee00d3ff3092588ad59) Golden Headstone
+6 ![](https://i.imgur.com/rJ7RDxS.png) + 2 ![](https://i.imgur.com/yROmAF4.png) = ![](https://i.imgur.com/yLwRcQ7.png) Golden Headstone
 
-6 ![](https://i.imgur.com/rJ7RDxS.png) + 2 ![](https://i.imgur.com/yROmAF4.png) = ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/2/21/Golden_Gravestone.png?version=69a8f685498a7c5465f11ee24cbd4294) Golden Gravestone
+6 ![](https://i.imgur.com/rJ7RDxS.png) + 2 ![](https://i.imgur.com/yROmAF4.png) = ![](https://i.imgur.com/NFIDBQg.png) Golden Gravestone
 
-6 ![](https://i.imgur.com/rJ7RDxS.png) + 2 ![](https://i.imgur.com/yROmAF4.png) = ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/3/3d/Golden_Grave_Marker.png?version=b86335c4640ef0a36816002ebd824a52) Golden Grave Marker
+6 ![](https://i.imgur.com/rJ7RDxS.png) + 2 ![](https://i.imgur.com/yROmAF4.png) = ![](https://i.imgur.com/F7IzaI4.png) Golden Grave Marker
 
-6 ![](https://i.imgur.com/rJ7RDxS.png) + 2 ![](https://i.imgur.com/yROmAF4.png) = ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/df/Golden_Cross_Grave_Marker.png?version=fb522b5101eef8a0fd2bac52fce0c541) Golden Cross Grave Marker
+6 ![](https://i.imgur.com/rJ7RDxS.png) + 2 ![](https://i.imgur.com/yROmAF4.png) = ![](https://i.imgur.com/x4ZP9Yv.png) Golden Cross Grave Marker
 
 ![](https://i.imgur.com/mpJl96i.png) Any furnace
 
@@ -160,25 +160,17 @@
 
 5 ![](https://i.imgur.com/6HkpmGC.png) + ![](https://i.imgur.com/dp9F7Wm.png) + ![](https://i.imgur.com/LppCnjU.png) = 5 ![](https://i.imgur.com/CI9ovoC.png) Hallowed Seeds
 
-50 ![](https://i.imgur.com/MuOq7sH.png) + ![](https://i.imgur.com/dp9F7Wm.png) + 
-
-2 ![](https://i.imgur.com/CI9ovoC.png) = 50 ![](https://i.imgur.com/jRsmGvG.png) Pink Ice Block
+50 ![](https://i.imgur.com/MuOq7sH.png) + ![](https://i.imgur.com/dp9F7Wm.png) + 2 ![](https://i.imgur.com/CI9ovoC.png) = 50 ![](https://i.imgur.com/jRsmGvG.png) Pink Ice Block
 
 25 ![](https://i.imgur.com/jRsmGvG.png) + ![](https://i.imgur.com/msEtS75.png) = 25 ![](https://i.imgur.com/MuOq7sH.png) Ice Block
 
 25 ![](https://i.imgur.com/jRsmGvG.png) + ![](https://i.imgur.com/1Pbc1X0.png) = 25 ![](https://i.imgur.com/MuOq7sH.png) Ice Block
 
-50 ![](https://i.imgur.com/rYCauRz.png) + ![](https://i.imgur.com/dp9F7Wm.png) + 
+50 ![](https://i.imgur.com/rYCauRz.png) + ![](https://i.imgur.com/dp9F7Wm.png) + 2 ![](https://i.imgur.com/CI9ovoC.png) = 50 ![](https://i.imgur.com/2FZyOGQ.png) Pearlsand Block
 
-2 ![](https://i.imgur.com/CI9ovoC.png) = 50 ![](https://i.imgur.com/2FZyOGQ.png) Pearlsand Block
+50 ![](https://i.imgur.com/jME6bMS.png) + ![](https://i.imgur.com/dp9F7Wm.png) + 2 ![](https://i.imgur.com/CI9ovoC.png) = 50 ![](https://i.imgur.com/tpihEHy.png) Hardened Pearlsand Block
 
-50 ![](https://i.imgur.com/jME6bMS.png) + ![](https://i.imgur.com/dp9F7Wm.png) + 
-
-2 ![](https://i.imgur.com/CI9ovoC.png) = 50 ![](https://i.imgur.com/tpihEHy.png) Hardened Pearlsand Block
-
-50 ![](https://i.imgur.com/vmRo0MC.png) + ![](https://i.imgur.com/dp9F7Wm.png) + 
-
-2 ![](https://i.imgur.com/CI9ovoC.png) = 50 ![](https://i.imgur.com/l7X3ysX.png) Pearlsandstone Block
+50 ![](https://i.imgur.com/vmRo0MC.png) + ![](https://i.imgur.com/dp9F7Wm.png) + 2 ![](https://i.imgur.com/CI9ovoC.png) = 50 ![](https://i.imgur.com/l7X3ysX.png) Pearlsandstone Block
 
 25 ![](https://i.imgur.com/2FZyOGQ.png) + ![](https://i.imgur.com/msEtS75.png) = 25 ![](https://i.imgur.com/rYCauRz.png) Sand Block
 
@@ -192,9 +184,7 @@
 
 25 ![](https://i.imgur.com/l7X3ysX.png) + ![](https://i.imgur.com/1Pbc1X0.png) = 25 ![](https://i.imgur.com/vmRo0MC.png) Sandstone Block
 
-50 ![](https://i.imgur.com/DXWhblB.png) + ![](https://i.imgur.com/dp9F7Wm.png) + 
-
-2 ![](https://i.imgur.com/CI9ovoC.png) = 50 ![](https://i.imgur.com/gfdaCCG.png) Pearlstone block
+50 ![](https://i.imgur.com/DXWhblB.png) + ![](https://i.imgur.com/dp9F7Wm.png) + 2 ![](https://i.imgur.com/CI9ovoC.png) = 50 ![](https://i.imgur.com/gfdaCCG.png) Pearlstone block
 
 25 ![](https://i.imgur.com/gfdaCCG.png) + ![](https://i.imgur.com/msEtS75.png) = 25 ![](https://i.imgur.com/DXWhblB.png) Stone Block
 
@@ -204,23 +194,15 @@
 
 4 ![](https://i.imgur.com/wU4I12c.png) + ![](https://i.imgur.com/FwRMjn5.png) + ![](https://i.imgur.com/LppCnjU.png) = 4 ![](https://i.imgur.com/Hap3SFk.png) Crimson Seeds
 
-25 ![](https://i.imgur.com/MuOq7sH.png) + ![](https://i.imgur.com/msEtS75.png) + 
-
-![](https://i.imgur.com/wU4I12c.png) = 25 ![](https://i.imgur.com/ebgDVJr.png) Purple Ice Block
+25 ![](https://i.imgur.com/MuOq7sH.png) + ![](https://i.imgur.com/msEtS75.png) + ![](https://i.imgur.com/wU4I12c.png) = 25 ![](https://i.imgur.com/ebgDVJr.png) Purple Ice Block
 
 25 ![](https://i.imgur.com/ebgDVJr.png) + ![](https://i.imgur.com/TxLjmxa.png) = 25 ![](https://i.imgur.com/MuOq7sH.png) Ice Block
 
-25 ![](https://i.imgur.com/rYCauRz.png) + ![](https://i.imgur.com/msEtS75.png) + 
+25 ![](https://i.imgur.com/rYCauRz.png) + ![](https://i.imgur.com/msEtS75.png) + ![](https://i.imgur.com/wU4I12c.png) = 25 ![](https://i.imgur.com/MbkGOuu.png) Ebonsand Block
 
-![](https://i.imgur.com/wU4I12c.png) = 25 ![](https://i.imgur.com/MbkGOuu.png) Ebonsand Block
+25 ![](https://i.imgur.com/jME6bMS.png) + ![](https://i.imgur.com/msEtS75.png) + ![](https://i.imgur.com/wU4I12c.png) = 25 ![](https://i.imgur.com/9QFDF0z.png) Hardened Ebonsand Block
 
-25 ![](https://i.imgur.com/jME6bMS.png) + ![](https://i.imgur.com/msEtS75.png) + 
-
-![](https://i.imgur.com/wU4I12c.png) = 25 ![](https://i.imgur.com/9QFDF0z.png) Hardened Ebonsand Block
-
-25 ![](https://i.imgur.com/vmRo0MC.png) + ![](https://i.imgur.com/msEtS75.png) + 
-
-![](https://i.imgur.com/wU4I12c.png) = 25 ![](https://i.imgur.com/UfcUUKO.png) Ebonsandstone Block
+25 ![](https://i.imgur.com/vmRo0MC.png) + ![](https://i.imgur.com/msEtS75.png) + ![](https://i.imgur.com/wU4I12c.png) = 25 ![](https://i.imgur.com/UfcUUKO.png) Ebonsandstone Block
 
 25 ![](https://i.imgur.com/MbkGOuu.png) + ![](https://i.imgur.com/TxLjmxa.png) = 25 ![](https://i.imgur.com/rYCauRz.png) Sand Block
 
@@ -228,9 +210,7 @@
 
 25 ![](https://i.imgur.com/UfcUUKO.png) + ![](https://i.imgur.com/TxLjmxa.png) = 25 ![](https://i.imgur.com/vmRo0MC.png) Sandstone Block
 
-25 ![](https://i.imgur.com/DXWhblB.png) + ![](https://i.imgur.com/msEtS75.png) + 
-
-![](https://i.imgur.com/wU4I12c.png) = 25 ![](https://i.imgur.com/k84cg2A.png) Ebonstone Block
+25 ![](https://i.imgur.com/DXWhblB.png) + ![](https://i.imgur.com/msEtS75.png) + ![](https://i.imgur.com/wU4I12c.png) = 25 ![](https://i.imgur.com/k84cg2A.png) Ebonstone Block
 
 25 ![](https://i.imgur.com/k84cg2A.png) + ![](https://i.imgur.com/TxLjmxa.png) = 25 ![](https://i.imgur.com/DXWhblB.png) Stone Block
 
@@ -238,23 +218,15 @@
 
 4 ![](https://i.imgur.com/Hap3SFk.png) + ![](https://i.imgur.com/FwRMjn5.png) + ![](https://i.imgur.com/LppCnjU.png) = 4 ![](https://i.imgur.com/wU4I12c.png) Corrupt Seeds
 
-25 ![](https://i.imgur.com/MuOq7sH.png) + ![](https://i.imgur.com/1Pbc1X0.png) + 
-
-![](https://i.imgur.com/Hap3SFk.png) = 25 ![](https://i.imgur.com/Z5bNy4a.png) Crimson Seeds
+25 ![](https://i.imgur.com/MuOq7sH.png) + ![](https://i.imgur.com/1Pbc1X0.png) + ![](https://i.imgur.com/Hap3SFk.png) = 25 ![](https://i.imgur.com/Z5bNy4a.png) Crimson Seeds
 
 25 ![](https://i.imgur.com/Z5bNy4a.png) + ![](https://i.imgur.com/TxLjmxa.png) = 25 ![](https://i.imgur.com/MuOq7sH.png) Ice Block
 
-25 ![](https://i.imgur.com/rYCauRz.png) + ![](https://i.imgur.com/1Pbc1X0.png) + 
+25 ![](https://i.imgur.com/rYCauRz.png) + ![](https://i.imgur.com/1Pbc1X0.png) + ![](https://i.imgur.com/Hap3SFk.png) = 25 ![](https://i.imgur.com/ngV55uQ.png) Crimsand Block
 
-![](https://i.imgur.com/Hap3SFk.png) = 25 ![](https://i.imgur.com/ngV55uQ.png) Crimsand Block
+25 ![](https://i.imgur.com/jME6bMS.png) + ![](https://i.imgur.com/1Pbc1X0.png) + ![](https://i.imgur.com/Hap3SFk.png) = 25 ![](https://i.imgur.com/qmgm3zH.png) Hardened Crimsand block
 
-25 ![](https://i.imgur.com/jME6bMS.png) + ![](https://i.imgur.com/1Pbc1X0.png) + 
-
-![](https://i.imgur.com/Hap3SFk.png) = 25 ![](https://i.imgur.com/qmgm3zH.png) Hardened Crimsand block
-
-25 ![](https://i.imgur.com/vmRo0MC.png) + ![](https://i.imgur.com/1Pbc1X0.png) + 
-
-![](https://i.imgur.com/Hap3SFk.png) = 25 ![](https://i.imgur.com/hVHVvFK.png) Crimsandstone Block
+25 ![](https://i.imgur.com/vmRo0MC.png) + ![](https://i.imgur.com/1Pbc1X0.png) + ![](https://i.imgur.com/Hap3SFk.png) = 25 ![](https://i.imgur.com/hVHVvFK.png) Crimsandstone Block
 
 25 ![](https://i.imgur.com/ngV55uQ.png) + ![](https://i.imgur.com/TxLjmxa.png) = 25 ![](https://i.imgur.com/rYCauRz.png) Sand Block
 
@@ -262,16 +234,10 @@
 
 25 ![](https://i.imgur.com/hVHVvFK.png) + ![](https://i.imgur.com/TxLjmxa.png) = 25 ![](https://i.imgur.com/vmRo0MC.png) Sandstone Block
 
-25 ![](https://i.imgur.com/DXWhblB.png) + ![](https://i.imgur.com/1Pbc1X0.png) + 
-
-![](https://i.imgur.com/Hap3SFk.png) = 25 ![](https://i.imgur.com/bMpXI4J.png) Crimstone Block
+25 ![](https://i.imgur.com/DXWhblB.png) + ![](https://i.imgur.com/1Pbc1X0.png) + ![](https://i.imgur.com/Hap3SFk.png) = 25 ![](https://i.imgur.com/bMpXI4J.png) Crimstone Block
 
 25 ![](https://i.imgur.com/bMpXI4J.png) + ![](https://i.imgur.com/TxLjmxa.png) = 25 ![](https://i.imgur.com/DXWhblB.png) Stone Block
 
-![](https://i.imgur.com/FwRMjn5.png) + 5 ![](https://i.imgur.com/dp9F7Wm.png) + 
+![](https://i.imgur.com/FwRMjn5.png) + 5 ![](https://i.imgur.com/dp9F7Wm.png) + ![](https://i.imgur.com/OI7GO9c.png) + ![](https://i.imgur.com/rqhXu1B.png) = ![](https://i.imgur.com/S58uBXR.png) Scourge of the Corruptor
 
-![](https://i.imgur.com/OI7GO9c.png) + ![](https://i.imgur.com/rqhXu1B.png) = ![](https://i.imgur.com/S58uBXR.png) Scourge of the Corruptor
-
-![](https://i.imgur.com/FwRMjn5.png) + 5 ![](https://i.imgur.com/dp9F7Wm.png) + 
-
-![](https://i.imgur.com/q0Uw2Xb.png) + ![](https://i.imgur.com/S58uBXR.png) = ![](https://i.imgur.com/rqhXu1B.png) Vampire Knives
+![](https://i.imgur.com/FwRMjn5.png) + 5 ![](https://i.imgur.com/dp9F7Wm.png) + ![](https://i.imgur.com/q0Uw2Xb.png) + ![](https://i.imgur.com/S58uBXR.png) = ![](https://i.imgur.com/rqhXu1B.png) Vampire Knives
