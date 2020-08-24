@@ -16,25 +16,25 @@
 
 ![](https://i.imgur.com/OFUDXD1.png) Any anvil
 
-2 ![](https://i.imgur.com/CG6QERY.png) + 30 ![](https://i.imgur.com/t6CveYT.png) = ![](https://i.imgur.com/MNldKvN.png) Bone Welder
+2 ![](https://i.imgur.com/CG6QERY.png) + 30 ![](https://i.imgur.com/t6CveYT.png) = ![](https://i.imgur.com/L8kWCIV.png) Bone Welder
 
 2 ![](https://i.imgur.com/CG6QERY.png) + 20 ![](https://i.imgur.com/JOB256p.png) + 10 ![](https://i.imgur.com/EEKseSJ.png) = ![](https://i.imgur.com/kdn54Fa.png) Daemon Forge
 
-2 ![](https://i.imgur.com/CG6QERY.png) + 10 ![](https://i.imgur.com/BepD5ou.png) + 20 ![](https://i.imgur.com/iTbXUPc.png) = ![](https://i.imgur.com/hxLHaeD.png) Honey Dispenser
+2 ![](https://i.imgur.com/CG6QERY.png) + 10 ![](https://i.imgur.com/BepD5ou.png) + 20 ![](https://i.imgur.com/iTbXUPc.png) = ![](https://i.imgur.com/yc3uLIX.png) Honey Dispenser
 
-2 ![](https://i.imgur.com/CG6QERY.png) + 30 ![](https://i.imgur.com/MuOq7sH.png)(Any) = ![](https://i.imgur.com/K4c1be6.png) Ice Machine
+2 ![](https://i.imgur.com/CG6QERY.png) + 30 ![](https://i.imgur.com/MuOq7sH.png)(Any) = ![](https://i.imgur.com/zM1koIq.png) Ice Machine
 
-2 ![](https://i.imgur.com/CG6QERY.png) + 30 ![](https://i.imgur.com/QHIc804.png) = ![](https://i.imgur.com/vqnaR2S.png) Lihzahrd Furnace
+2 ![](https://i.imgur.com/CG6QERY.png) + 30 ![](https://i.imgur.com/QHIc804.png) = ![](https://i.imgur.com/UFLYPMx.png) Lihzahrd Furnace
 
-2 ![](https://i.imgur.com/CG6QERY.png) + 30 ![](https://i.imgur.com/JFdbHfe.png) = ![](https://i.imgur.com/wr9yLON.png) Sky Mill
+2 ![](https://i.imgur.com/CG6QERY.png) + 30 ![](https://i.imgur.com/JFdbHfe.png) = ![](https://i.imgur.com/8c9ExOv.png) Sky Mill
 
-2 ![](https://i.imgur.com/CG6QERY.png) + 20 ![](https://i.imgur.com/cjxhxZD.png) (or ![](https://i.imgur.com/4XGgalQ.png)) = ![](https://i.imgur.com/SizMFL1.png) Meat Grinder
+2 ![](https://i.imgur.com/CG6QERY.png) + 20 ![](https://i.imgur.com/cjxhxZD.png) (or ![](https://i.imgur.com/4XGgalQ.png)) = ![](https://i.imgur.com/R9GJs9I.png) Meat Grinder
 
-3 ![](https://i.imgur.com/CG6QERY.png) + 20 ![](https://i.imgur.com/cjxhxZD.png) (or ![](https://i.imgur.com/4XGgalQ.png)) + 4 ![](https://i.imgur.com/AbMJ2mp.png) = ![](https://i.imgur.com/9h0wrwq.png)
+3 ![](https://i.imgur.com/CG6QERY.png) + 20 ![](https://i.imgur.com/cjxhxZD.png) (or ![](https://i.imgur.com/4XGgalQ.png)) + 4 ![](https://i.imgur.com/AbMJ2mp.png) = ![](https://i.imgur.com/xNqNMlL.png) Solidifier
 
-3 ![](https://i.imgur.com/CG6QERY.png) + 20 ![](https://i.imgur.com/cjxhxZD.png) (or ![](https://i.imgur.com/4XGgalQ.png)) + 8 ![](https://i.imgur.com/HuFvwgz.png) = ![](https://i.imgur.com/yBG7JX6.png) Extractinator
+3 ![](https://i.imgur.com/CG6QERY.png) + 20 ![](https://i.imgur.com/cjxhxZD.png) (or ![](https://i.imgur.com/4XGgalQ.png)) + 8 ![](https://i.imgur.com/dDcWDTl.png) = ![](https://i.imgur.com/yBG7JX6.png) Extractinator
 
-3 ![](https://i.imgur.com/CG6QERY.png) + 10 ![](https://i.imgur.com/cjxhxZD.png) + 10 ![](https://i.imgur.com/4XGgalQ.png) + 4 ![](https://i.imgur.com/rfL9hDa.png)(Any) = ![](https://i.imgur.com/b24nAQY.png) Blend-O-Matic
+3 ![](https://i.imgur.com/CG6QERY.png) + 10 ![](https://i.imgur.com/cjxhxZD.png) + 10 ![](https://i.imgur.com/4XGgalQ.png) + 4 ![](https://i.imgur.com/cL1cPTb.png)(Any) = ![](https://i.imgur.com/b24nAQY.png) Blend-O-Matic
 
 2 ![](https://i.imgur.com/cjxhxZD.png) (or ![](https://i.imgur.com/4XGgalQ.png)) + 2 ![](https://i.imgur.com/yROmAF4.png) = ![](https://i.imgur.com/D3AkfvX.png) Gold Chest
 
